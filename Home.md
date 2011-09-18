@@ -3,7 +3,7 @@ This wiki page should serve as the main source of information for Ruby course at
 
 ## Lecture materials
 ### Lecture 01 - Introduction to Ruby
-[[Outline]]
+[[Lecture 01 - Outline]]
 
 [[Ruby Code Style]]
 
