@@ -1,0 +1,1 @@
+This wiki page should serve as the main source of information for Ruby course at FI MUNI.
