@@ -51,6 +51,9 @@ you.use! Ruby if you.like? Ruby
 
 ```ruby
 you.use! Anything unless you.like? Ruby
+
+# Do not use this!
+you.use! Anything if !you.like? Ruby
 ```
 
 #### Cycles
