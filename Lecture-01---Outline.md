@@ -1,5 +1,3 @@
-## Lecture 01 - Outline
-
 ### About Ruby
 * Made in Japan (*1995) by Yukihiro “matz” Matsumoto
 * combining: Perl, Smalltalk, Ada, Lisp
