@@ -89,7 +89,7 @@
   * :name is immutable
   * :name is in memory only once
 * useful/recommended as hash (Ruby's dict/associative array) keys - read further
-* "name".to_sym => :sym ... never to this with strings from users
+* "name".to_sym => :name ... never do this with user generated data
 
 #### Boolean expressions
 * not-true - only false or nil
