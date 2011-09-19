@@ -11,7 +11,6 @@
 * Ruby @ Wikipedia (http://en.wikipedia.org/wiki/Ruby_(programming_language))
 * Ruby Best Practices (http://rubybestpractices.com)
 * Read Ruby 1.9 - ebook with a lot of examples (http://ruby.runpaint.org/)
-
 * Ruby on Rails Guides (http://guides.rubyonrails.org)
 * Railscasts (http://railscasts.com)
 
