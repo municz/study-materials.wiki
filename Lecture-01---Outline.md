@@ -1,10 +1,11 @@
 ### About Ruby
-* Made in Japan (*1995) by Yukihiro “matz” Matsumoto
-* combining: Perl, Smalltalk, Ada, Lisp
-* multipurpose language (not only for web sites)
-* dynamic-typing
-* meta-programming
 * http://www.ruby-lang.org
+* Made in Japan (*1995) by Yukihiro “matz” Matsumoto
+* Combining Perl, Smalltalk, Ada, Lisp and other
+* Multipurpose language (not only for web sites)
+* Dynamic-typing
+* Meta-programming
+* There are many alternative implementation such as [JRuby](http://jruby.org), [Rubinius](http://rubini.us), [IronRuby](http://ironruby.net) or [MagLev](http://ruby.gemstone.com)
 
 #### Natural, but not simple
 * Closer to natural language
