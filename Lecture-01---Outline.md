@@ -383,7 +383,7 @@ lambda { |x| return x }.call("hello")
 
 # or
 
-->(x) { |x| return x }.call("hello") # Ruby 1.9 syntax
+->(x) { return x }.call("hello") # Ruby 1.9 syntax
 # => "hello"
 ```
 
