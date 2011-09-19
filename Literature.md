@@ -12,5 +12,5 @@
 * Ruby Best Practices (http://rubybestpractices.com)
 * Read Ruby 1.9 - ebook with a lot of examples (http://ruby.runpaint.org/)
 * Ruby on Rails Guides (http://guides.rubyonrails.org)
-* Railscasts (http://railscasts.com)
+* Railscasts - screencast about Ruby on Rails (http://railscasts.com)
 
