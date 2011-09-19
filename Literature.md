@@ -1,10 +1,10 @@
 ## Books
 
-* Russ Olsen: Eloquent Ruby
-* David A. Black: The Well-Grounded Rubyist
-* Paolo Perrotta: Metaprogramming Ruby: Program Like the Ruby Pros
-* Jose Valim: Crafting Rails Applications: Expert Practices for Everyday Rails Development
-* Yehuda Katz and Ryan A. Bigg: Rails 3 in Action
+* Russ Olsen: [Eloquent Ruby](http://amzn.com/0321584104)
+* David A. Black: [The Well-Grounded Rubyist](http://amzn.com/1933988657)
+* Paolo Perrotta: [Metaprogramming Ruby: Program Like the Ruby Pros](http://amzn.com/1934356476)
+* Yehuda Katz and Ryan A. Bigg: [Rails 3 in Action](http://amzn.com/1935182277)
+* Jose Valim: [Crafting Rails Applications: Expert Practices for Everyday Rails Development](http://amzn.com/1934356735)
 
 ## Online materials
 
