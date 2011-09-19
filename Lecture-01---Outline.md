@@ -29,7 +29,7 @@
 
 #### If-then-else
 
-* the classic form:
+* the classic form
 
 ```ruby
 if you.like? Ruby
@@ -39,7 +39,7 @@ else
 end
 ```
 
-* the modifier form:
+* the modifier form
 
 ```ruby
 you.use! Ruby if you.like? Ruby
@@ -343,7 +343,7 @@ puts "No surprise" if match[1] =~ /Chuck/
 "Please call 420123456 or 421888888"[/421([0-9]+)/,1]
 
 "<title>Ruby</title><p>lang</p>".split(/<\/?.*?>/)
-# => ["","Ruby","","Lang"]
+# => ["", "Ruby", "", "Lang"]
 
 "<title>Ruby</title><p>lang</p>".split(/(<\/?.*?>)/)
 # => ["", "<title>", "Ruby", "</title>", "", "<p>", "lang", "</p>"]
