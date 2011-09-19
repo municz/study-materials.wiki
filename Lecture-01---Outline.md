@@ -91,7 +91,7 @@ end
 * II. way
  
 ```ruby
-case
+case input
   when input.size < 8 then "What a short name"
   when input.size < 15 then "That's OK :)"
   else "That long? Seriously?"
