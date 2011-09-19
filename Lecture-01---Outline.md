@@ -4,6 +4,7 @@
 * multipurpose language (not only for web sites)
 * dynamic-typing
 * meta-programming
+* http://www.ruby-lang.org
 
 #### Natural, but not simple
 * Closer to natural language
