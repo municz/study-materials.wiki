@@ -168,7 +168,7 @@ end
   * arguments given as options (hash)
 
 ```ruby
-def say_hello(options)
+def say_hello(options = {})
   "#{ options[:greeting] } #{ options[:name] }"
 end
 ```
