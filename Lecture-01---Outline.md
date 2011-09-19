@@ -1,14 +1,16 @@
 ### About Ruby
 * Made in Japan (*1995) by Yukihiro “matz” Matsumoto
 * combining: Perl, Smalltalk, Ada, Lisp
-* multi-purpose language (not only for web sites)
+* multipurpose language (not only for web sites)
 * dynamic-typing
 * meta-programming
 
 #### Natural, but not simple
 * Closer to natural language
 
-`1000.times { puts "I will never write unreadable code" }`
+```ruby
+1000.times { puts "I will never write unreadable code" }
+```
 
 * Clear syntax: 
   * semicolons, brackets - optional
@@ -29,79 +31,100 @@
 
 * the classic form:
 
-         if you.like? Ruby
-           you.use! Ruby
-         else
-           you.use! Anything
-         end
+```ruby
+if you.like? Ruby
+  you.use! Ruby
+else
+  you.use! Anything
+end
+```
 
 * the modifier form:
 
-         you.use! Ruby if you.like? Ruby
+```ruby
+you.use! Ruby if you.like? Ruby
+```
+
 * the negative form
 
-         you.use! Anything unless you.like? Ruby
-
+```ruby
+you.use! Anything unless you.like? Ruby
+```
 
 #### Cycles
 
-* while / until
+* `while` / `until`
 
-          while input = STDIN.gets.chomp and !input.empty?
-              puts input.reverse
-          end
+```ruby
+while input = STDIN.gets.chomp and !input.empty?
+  puts input.reverse
+end
 
-          puts "I was in #{cities.pop}" until cities.empty?
+puts "I was in #{ cities.pop }" until cities.empty?
+```
 
-
-* for
+* `for`
   * strongly recommended to avoid - there are other ways
 
 * Enumerable methods - read further
 
-         cities.each { |city| puts "I was in #{city}" }
+```ruby
+cities.each { |city| puts "I was in #{ city }" }
+```
 
 #### Switch
 * I. way
 
-        case input
-          when "help","?"
-            puts "type help, a number or introduce youself "
-          when Integer
-            puts input.times { puts "Hello" }
-          when /^My name is (.*)$/
-            puts "Hello #{$1}"
-          else
-            puts "I don't understand"
-        end
+```ruby
+case input
+  when "help", "?"
+    puts "type help, a number or introduce yourself "
+  when Integer
+    puts input.times { puts "Hello" }
+  when /^My name is (.*)$/
+    puts "Hello #{ $1 }"
+  else
+    puts "I don't understand"
+end
+```
 
 * II. way
-
-        case
-          when input.size < 8 then "what a short name"
-          when input.size < 15 then "thats OK :)"
-          else "That long? Serriously?"
-        end
+ 
+```ruby
+case
+  when input.size < 8 then "What a short name"
+  when input.size < 15 then "That's OK :)"
+  else "That long? Seriously?"
+end
+```
 
 #### Symbols
 * almost, but not quite, entirely unlike strings
-* :name vs. "name"
-  * :name is immutable
-  * :name is in memory only once
-* useful/recommended as hash (Ruby's dict/associative array) keys - read further
-* "name".to_sym => :name ... never do this with user generated data
+* `:name` vs. `"name"`
+  * `:name` is immutable
+  * `:name` is in memory only once
+* useful / recommended as hash (Ruby's dictionary / associative array) keys - read further
+* never do this with user generated data
+
+```ruby
+"name".to_sym # => :name 
+```
 
 #### Boolean expressions
-* not-true - only false or nil
-* true - everything else (true, '', 0, [],...)
+* *not-true* - only `false` or `nil`
+* *true* - everything else (`true`, `''`, `0`, `[]`, ...)
 
-* &&,|| - recommanded for boolean operations in conditions (higher priority)
+* `&&`, `||` - recommended for Boolean operations in conditions (higher priority)
 
-      puts "Secure password" if p.size > 300 && p !~ /^[a-z]*$/
+```ruby
+puts "Secure password" if p.size > 300 && p !~ /^[a-z]*$/
+```
 
-* and, or - recommanded for control flow (lower priority)
+* `and`, `or` - recommended for control flow (lower priority) and they have a bit different [idiomatic meaning](http://avdi.org/devblog/2010/08/02/using-and-and-or-in-ruby/) than `&&` and `|`.
 
-      User.save and return 200 or return 409
+```ruby
+User.save and return 200 or return 409
+```
 
 ### Object-oriented programming
 
@@ -110,159 +133,221 @@
 
   * basic
 
-            # with () most of the time
-            def say_hello(name)
-              "Hello #{name}"
-            end
+```ruby
+# with () most of the time
+def say_hello(name)
+  "Hello #{ name }"
+end
+```
 
   * no arguments
 
-            # we don't use ()
-            def say_hello
-              "Hello #{name}"
-            end
+```ruby
+# we don't use ()
+def say_hello
+  "Hello #{ name }"
+end
+```
 
   * optional arguments
 
-            def say_hello(name = "Johny")
-              "Hello #{name}"
-            end
+```ruby
+def say_hello(name = "Johny")
+  "Hello #{ name }"
+end
+```
 
   * undefined count of arguments
 
-            def say_hello(greeting, *names)
-              "#{greeting} #{names.join(", ")}"
-            end
+```ruby
+def say_hello(greeting, *names)
+  "#{ greeting } #{ names.join(", ") }"
+end
+```
 
-  * args given as options (hash)
+  * arguments given as options (hash)
 
-            def say_hello(options)
-              "#{options[:greeting} #{options[:name]}"
-            end
+```ruby
+def say_hello(options)
+  "#{ options[:greeting] } #{ options[:name] }"
+end
+```
 
   * class methods
 
-            def self.say_hello(name)
-              "...."
-            end
+```ruby
+def self.say_hello(name)
+  # ...
+end
+
+# or
+
+# This is very useful when you have many class methods
+class << self
+  def say_hello(name)
+    # ...
+  end
+end
+```
 
 * calls
 
-        say_hello
-        say_hello(World)
+```ruby
+say_hello
+say_hello(World)
 
-        names = ["Sisoj","Psojic"]
-        say_hello(*names)
+names = ["Sisoj", "Psojic"]
+say_hello(*names)
 
-        say_hello(:greeting => "Hello", :name => "World") # all versions
-        say_hello(greeting: "Hello", :name: "World")      # ruby >= 1.9
+say_hello(:greeting => "Hello", :name => "World")
+say_hello(greeting: "Hello", name: "World")       # Ruby 1.9 syntax
+```
 
 #### Classes
 * definitions
 
-        class Phone
-          attr_accessor :name
-          attr_reader :number
-          def initialize(name, number)
-            @name, @number = name, number
-          end
-        end
+```ruby
+class Phone
+  attr_accessor :name
+  attr_reader :number
 
-* inheritence
+  def initialize(name, number)
+    @name, @number = name, number
+  end
+end
+```
 
-        class CellPhone < Phone
-          def smart?
-            iq > 140
-          end
-        end
+* inheritance
+
+```ruby
+class CellPhone < Phone
+  def smart?
+    @iq > 140
+  end
+end
+```
 
 #### Modules
 * definitions
 
-        module PhoneBook
-        end
+```ruby
+module PhoneBook
+end
+```
 
 * organization structure
 * mixins
 
-        module Dragable
-           def drag(delta_x, delta_y)
-              position_x += delta_x
-              position_y += delta_y
-           end  
-        end
+```ruby
+module Draggable
+  def drag(delta_x, delta_y)
+    @position_x += delta_x
+    @position_y += delta_y
+  end  
+end
 
-        class Window
-          include Dragable
-          attr_accessor :position_x, position_y
-        end
+class Window
+  include Draggable
 
-        class Icon
-          include Dragable
-          attr_accessor :position_x, position_y
-        end
+  attr_accessor :position_x, position_y
+end
 
- * usable mixins: Enumerable, Sortable
+class Icon
+  include Draggable
+
+  attr_accessor :position_x, position_y
+end
+```
+
+ * usable mixins: `Enumerable`, `Sortable`
 
 #### Strings & Regexp
 * I. way
 
-        user_name = "Ivan"
+```ruby
+user_name = "Ivan"
+```
+
 * II. way
 
-        subject = %{Hello "#{user_name}"}
-        subject = %|Hello "#{user_name}"|
+```ruby
+subject = %{ Hello #{ user_name } }
+
+# or
+
+subject = %|Hello #{ user_name }|
+```
+
 * III. way
 
-        message = <<EOS
-                "#{subject}"
-                Thanks for using Ruby
-        EOS
+```ruby
+message = <<EOS
+            "#{ subject }"
+            Thanks for using Ruby
+EOS
+```
 
-        message = <<-EOS
-                "#{subject}"
-                Thanks for using Ruby
-                EOS
+```ruby
+message = <<-EOS
+             "#{ subject }"
+             Thanks for using Ruby
+             EOS
+```
 
 #### Useful String methods
 
-* chomp
+* `chomp`
 
-        "123\n".chomp # => "123"
-* strip
+```ruby
+"123\n".chomp # => "123"
+```
 
-        "  123  ".strip # => "123"
-* include?
+* `strip`
 
-        "12345".include? "234" # => true
-* upcase, downcase
+```ruby
+"  123  ".strip # => "123"
+```
 
-        "hello".upcase # => "HELLO"
+* `include?`
+
+```ruby
+"12345".include? "234" # => true
+```
+* `upcase`, `downcase`
+
+```ruby
+"hello".upcase # => "HELLO"
+```
 
 #### Regexps
 * definition
 
-        /^hello$/
-        Regexp.new("^hello$")
+```ruby
+/^hello$/
+Regexp.new("^hello$")
+```
 
 * usage
 
-        "hello" =~ /^hello$/ # => true
-        "Chuck Norris" =~ /([a-z]+) ([a-z]+)/i
+```ruby
+"hello" =~ /^hello$/ # => true
+"Chuck Norris" =~ /([a-z]+) ([a-z]+)/i
 
-        match = "Chuck Norris used Roundhouse Kick".match(/^(.*) used (.*)$/)
-        puts "#{match[2]} has killed again"
-        puts "No surprise" if match[1] =~ /Chuck/
+match = "Chuck Norris used Roundhouse Kick".match(/^(.*) used (.*)$/)
 
-        "Please call 123456"[12..-1]
-        "Please call 123456"[/[0-9]+/]
-        "Please call 420123456 or 421888888"[/421([0-9]+)/,1]
+puts "#{ match[2] } has killed again"
+puts "No surprise" if match[1] =~ /Chuck/
 
-        "<title>Ruby</title><p>lang</p>".split(/<\/?.*?>/)
-        # => ["","Ruby","","Lang"]
+"Please call 123456"[12..-1]
+"Please call 123456"[/[0-9]+/]
+"Please call 420123456 or 421888888"[/421([0-9]+)/,1]
 
-        "<title>Ruby</title><p>lang</p>".split(/(<\/?.*?>)/)
-        # => ["", "<title>", "Ruby", "</title>", "", "<p>", "lang", "</p>"]
+"<title>Ruby</title><p>lang</p>".split(/<\/?.*?>/)
+# => ["","Ruby","","Lang"]
+
+"<title>Ruby</title><p>lang</p>".split(/(<\/?.*?>)/)
+# => ["", "<title>", "Ruby", "</title>", "", "<p>", "lang", "</p>"]
+```
 
 ### Collections & Blocks
 
@@ -270,65 +355,96 @@
 * "anonymous methods"
 * yield
 
-        def open(path)
-          file = File.open(path)
-          yield file if block_given?
-          file.close
-        end
-        open("message.txt") { |f| puts f.read }
+```ruby
+def open(path)
+  file = File.open(path)
+  yield file if block_given?
+  file.close
+end
+
+open("message.txt") { |file| puts file.read }
+```
 
 * method argument
 
-        def open(path,&block)
-          file = File.open(path)
-          block.call(file) if block
-          file.close
-        end
+```ruby
+def open(path, &block)
+  file = File.open(path)
+  block.call(file) if block
+  file.close
+end
+```
 
 * lambda
 
-        lambda {|x| return x}.call("hello") # => "hello"
+```ruby
+lambda { |x| return x }.call("hello")
+# => "hello"
+
+# or
+
+->(x) { |x| return x }.call("hello") # Ruby 1.9 syntax
+# => "hello"
+```
 
 * Proc
 
-        Proc.new {|x| return x}.call("hello") # => Exception: unexpected return
+```ruby
+Proc.new { |x| return x }.call("hello")
+# => Exception: unexpected return
+```
 
 #### Collections
 * arrays
 
-        cities = ["Brno", "Praha"]
+```ruby
+cities = ["Brno", "Praha"]
+```
 
 * hashes
 
-        options = {:lang => "CZ"}
+```ruby
+options = { :lang => "CZ" }
+
+# or
+
+options = { lang: "CZ" }  # Ruby 1.9 syntax and default hash syntax in Rails from 3.1 under Ruby 1.9
+```
+
   (why symbols as keys?)
 
 * sets
 
-        Set.new([:a, :b, :a])
+```ruby
+require 'set'
+
+Set.new([:a, :b, :a])
+```
 
 #### Useful methods
-* each
-* map
-* find, find_all
-* sort, sort!, sort_by
-* min, max
-* inject
-* reverse, reverse!
-* all?, any?
-* zip
-
+* `each`
+* `map`
+* `find`, `find_all`
+* `sort`, `sort!`, `sort_by`
+* `min`, `max`
+* `inject`
+* `reverse`, `reverse!`
+* `all?`, `any?`
+* `zip`
 
 ### Unit tests
 * built-in framwork
 
-        class TestVersionNumber < Test::Unit::TestCase
-          def setup
-            @version = VersionNumber("1.2.3")
-          end
-          def test_equality
-            assert_equal(VersionNumber.new("1.2.3"), @version)
-          end
-        end
+```ruby
+class TestVersionNumber < Test::Unit::TestCase
+  def setup
+    @version = VersionNumber("1.2.3")
+  end
+
+  def test_equality
+    assert_equal(VersionNumber.new("1.2.3"), @version)
+  end
+end
+```
 
 * many others - separate lecture about testing later
