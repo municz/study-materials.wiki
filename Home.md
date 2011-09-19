@@ -14,4 +14,6 @@ This wiki page should serve as the main source of information for Ruby course at
 
 [Interactive Ruby Console](http://tryruby.org/)
 
+[How to work with GitHub and Git](http://help.github.com/)
+
 ## Extras
