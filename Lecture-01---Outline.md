@@ -111,43 +111,44 @@
 
   * basic
 
-          # with () most of the time
-          def say_hello(name)
-            "Hello #{name}"
-          end
+            # with () most of the time
+            def say_hello(name)
+              "Hello #{name}"
+            end
 
   * no arguments
 
-          # we don't use ()
-          def say_hello
-            "Hello #{name}"
-          end
+            # we don't use ()
+            def say_hello
+              "Hello #{name}"
+            end
 
   * optional arguments
 
-          def say_hello(name = "Johny")
-            "Hello #{name}"
-          end
+            def say_hello(name = "Johny")
+              "Hello #{name}"
+            end
 
   * undefined count of arguments
 
-          def say_hello(greeting, *names)
-            "#{greeting} #{names.join(", ")}"
-          end
+            def say_hello(greeting, *names)
+              "#{greeting} #{names.join(", ")}"
+            end
 
   * args given as options (hash)
 
-          def say_hello(options)
-            "#{options[:greeting} #{options[:name]}"
-          end
+            def say_hello(options)
+              "#{options[:greeting} #{options[:name]}"
+            end
 
   * class methods
 
-          def self.say_hello(name)
-            "...."
-          end
+            def self.say_hello(name)
+              "...."
+            end
 
 * calls
+
         say_hello
         say_hello(World)
 
