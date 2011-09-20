@@ -128,7 +128,8 @@ puts "Secure password" if p.size > 300 && p !~ /^[a-z]*$/
 * `and`, `or` - recommended for control flow (lower priority) and they have a bit different [idiomatic meaning](http://avdi.org/devblog/2010/08/02/using-and-and-or-in-ruby/) than `&&` and `|`.
 
 ```ruby
-User.save and return 200 or return 409
+User.save and return 200
+User.save or raise "Exception"
 ```
 
 ### Object-oriented programming
@@ -254,13 +255,13 @@ end
 class Window
   include Draggable
 
-  attr_accessor :position_x, position_y
+  attr_accessor :position_x, :position_y
 end
 
 class Icon
   include Draggable
 
-  attr_accessor :position_x, position_y
+  attr_accessor :position_x, :position_y
 end
 ```
 
