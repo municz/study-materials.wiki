@@ -175,6 +175,7 @@ end
 
 ```ruby
 def say_hello(options = {})
+  options = {:greeting => "Hello", :name => "World"}.merge(options)
   "#{ options[:greeting] } #{ options[:name] }"
 end
 ```
