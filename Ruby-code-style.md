@@ -1,7 +1,7 @@
 ## Formatting
 
 * UTF-8 file encoding
-* Indent with 2 spaces (never use tabs) 
+* Indent with 2 spaces (never use tabs!) 
 * Unix style line endings
 
 * Spaces around operators
@@ -12,12 +12,21 @@ a, b = 1, 2
 1 > 2 ? true : false; puts "Hi"
 [1, 2, 3].each { |e| puts e }
 ```
-* No spaces after (, [ and before ], ).
+* No spaces after `(`, `[` and before `]`, `)`
 
 ```ruby
 some(arg).other
 [1, 2, 3].length
 ```
+
+* Use a space after `{` and before `}` as possible
+
+```ruby
+[1, 2, 3].map { |number| number.upcase } # mainly in block it is for better readability
+{ :number = > 1 }                        # in hashes should be used spaces
+"Same #{ string }"                       # optionality to use spaces after / before
+```
+
 * Indent when as deep as case. (as suggested in the Pickaxe)
 
 ```ruby
@@ -73,18 +82,18 @@ end
 * Never use for, unless you exactly know why. Most of the time iterators should be used instead.
 
 ```ruby
-arr = [1, 2, 3]
+array = [1, 2, 3]
 
 # bad
-for elem in arr do
-  puts elem
+for element in array do
+  puts element
 end
 
 # good
-arr.each { |elem| puts elem }
+array.each { |element| puts element }
 ```
 
-* Never use then for multiline if/unless.
+* Never use `then` for multi-line `if` / `unless`.
 
 ```ruby
 # bad
@@ -97,10 +106,10 @@ if x.odd?
   puts "odd"
 end
 ```
-* Use when x; ... for one-line cases.
-* Use &&/|| for boolean expressions, and/or for control flow. (Rule of thumb: If you have to use outer parentheses, you are using the wrong operators.)
-* Avoid multiline ?: (the ternary operator), use if/unless instead.
-* Favor modifier if/unless usage when you have a single-line body.
+* Use `when x;` ... for one-line cases.
+* Use `&&` / `||` for Boolean expressions, `and` / `or` for control flow. (Rule of thumb: If you have to use outer parentheses, you are using the wrong operators.)
+* Avoid multi-line `?:` (the ternary operator), use `if` / `unless` instead.
+* Favor modifier `if` / `unless` usage when you have a single-line body.
 
 ```ruby
 # bad
@@ -135,7 +144,7 @@ x = Math.sin(y)
 array.delete e
 ```
 
-* Prefer {...} over do...end for single-line blocks. Avoid using {...} for multi-line blocks. Always use do...end for "control flow" and "method definitions" (e.g. in Rakefiles and certain DSLs.) Avoid do...end when chaining.
+* Prefer `{ ... }` over `do ... end` for single-line blocks. Avoid using `{ ... }` for multi-line blocks. Always use `do ... end` for "control flow" and "method definitions" (e.g. in Rakefiles and certain DSLs.) Avoid `do ... end` when chaining.
 
 * Avoid return where not required.
 
@@ -150,7 +159,7 @@ def some_method(some_arr)
   some_arr.size
 end
 ```
-* Avoid line continuation (\) where not required. In practice avoid using line continuations at all.
+* Avoid line continuation (`\`) where not required. In practice avoid using line continuations at all.
 
 ```ruby
 # bad
@@ -162,7 +171,7 @@ result = 1 \
 + 2
 ```
 
-* Using the return value of = is okay:
+* Using the `return` value of `=` is okay:
 
 ```ruby
 if v = array.grep(/foo/) ...
@@ -182,7 +191,6 @@ name ||= "Bozhidar"
 * Use snake_case for methods and variables.
 * Use CamelCase for classes and modules. (Keep acronyms like HTTP, RFC, XML uppercase.)
 * Use SCREAMING_SNAKE_CASE for other constants.
-* When using inject with short blocks, name the arguments |a, e| (mnemonic: accumulator, element)
 * When defining binary operators, name the argument "other".
 
 ```ruby
@@ -191,7 +199,7 @@ def +(other)
 end
 ```
 
-* Prefer map over collect, find over detect, find_all over select, size over length. This is not a hard requirement, though - if the use of the alias enhances readability - it’s ok to use it.
+* Prefer `map` over `collect`, `find` over `detect`, `find_all` over `select`, `size` over `length`. This is not a hard requirement, though - if the use of the alias enhances readability - it’s ok to use it.
 
 ## Comments
 
@@ -202,11 +210,11 @@ end
 
 ## Misc
 
-* Write ruby -w safe code.
+* Write `ruby -w` safe code.
 * Avoid hashes-as-optional-parameters. Does the method do too much?
 * Avoid long methods (longer than 10 LOC). Ideally most methods will be shorter than 5 LOC. Empty line do not contribute to the relevant LOC.
-* Avoid long parameter lists (more than 3-4 params).
-* Use def self.method to define singleton methods. This makes the methods more resistent to refactoring changes.
+* Avoid long parameter lists (more than 3-4 parameters).
+* Use def self.method to define singleton methods. This makes the methods more resistant to refactoring changes.
 
 ```ruby
 class TestClass
@@ -221,13 +229,13 @@ class TestClass
   end
 end
 ```
-* Add "global" methods to Kernel (if you have to) and make them private.
-* Avoid alias when alias_method will do.
-* Use OptionParser for parsing complex command line options and ruby -s for trivial command line options.
+* Add "global" methods to `Kernel` (if you have to) and make them `private`.
+* Avoid `alias` when `alias_method` will do.
+* Use `OptionParser` for parsing complex command line options and `ruby -s` for trivial command line options.
 * Write for Ruby 1.9. Don’t use legacy Ruby 1.8 constructs
-    * use the new lambda syntax
-    * methods like inject now accept method names as arguments - [1, 2, 3].inject(:+)
-* Avoid needless metaprogramming.
+    * use the new lambda syntax `->(x) { return x }`
+    * methods like inject now accept method names as arguments - `[1, 2, 3].inject(&:+)`
+* Avoid needless meta-programming.
 
 ## Design
 
