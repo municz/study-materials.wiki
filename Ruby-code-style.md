@@ -242,4 +242,4 @@ end
 * Be consistent. In an ideal world - be consistent with the points listed here in this guidelines.
 * Use common sense.
 
-[[1]](http://batsov.com/Programming/Ruby/2011/09/12/ruby-style-guide.html)
+Original version available at [http://batsov.com/Programming/Ruby/2011/09/12/ruby-style-guide.html](http://batsov.com/Programming/Ruby/2011/09/12/ruby-style-guide.html)
