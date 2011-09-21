@@ -1,4 +1,4 @@
-This wiki page should serve as the main source of information for Ruby course at FI MUNI.
+This wiki page should serve as the main source of information for Ruby at FI MUNI.
 
 ## Study materials
 
