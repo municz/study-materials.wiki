@@ -85,7 +85,7 @@ case input
   when "help", "?"
     puts "type help, a number or introduce yourself "
   when Integer
-    puts input.times { puts "Hello" }
+    input.times { puts "Hello" }
   when /^My name is (.*)$/
     puts "Hello #{ $1 }"
   else
