@@ -278,7 +278,7 @@ user_name = "Ivan"
 * II. way
 
 ```ruby
-subject = %{Hello "#{ user_name }" }
+subject = %{Hello "#{ user_name }"}
 
 # or
 
