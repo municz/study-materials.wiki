@@ -14,4 +14,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 [How to work with GitHub and Git](http://help.github.com/)
 
+### Lecture 02 - Advanced Ruby
+
+[[Lecture 02]]
 ## Extras
