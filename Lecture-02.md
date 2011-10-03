@@ -19,19 +19,20 @@ require "somefile.rb"
 The file, if it is not absolute path, will be looked from paths contained in $: variable. $: is Array and user is free to add it's own paths or delete others. Required files are tracked in variable $". If a path is already in $", than it will not be required again. $" is also Array and user is free to modify it.
 
 ## Class
+
 ### Open classes
 Unlike most languages, Ruby classes are open for modifications. This way programmer can modify behavior of classes defined by frameworks or Ruby itself.
 
 ```ruby
 class Clazz
   def call
-    puts "A"
+    "A"
   end
 end
 
 class Clazz
   def call
-    puts "B"
+    "B"
   end
 end
 
@@ -46,7 +47,7 @@ People unfamiliar with Ruby might ask, why is the precedent example valid and th
 classes are objects
 ```
 
-everything in Ruby is an object ... even a class. Don't you believe me? Try this example
+everything in Ruby is an object ... even a class. Don't you believe me? Try this example:
 
 ```ruby
 class A
@@ -80,4 +81,4 @@ A.call # => "A"
 B.call # => "B"
 C.call # => "C"
 D.call # => "D"
-``` 
+```
