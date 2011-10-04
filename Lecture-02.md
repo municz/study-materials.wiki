@@ -377,16 +377,16 @@ end
 
 Where will Ruby define the method now?? It is a bit more complicated. To understand this, we have to explain something else first.
 
-### Metaclass
-To understand how Ruby works, we have to understand what metaclasses are. Let's start with simple definition
+### eigenclass
+To understand how Ruby works, we have to understand what eigenclasses are. Let's start with simple definition
 
 ```
-every object in Ruby has it's own metaclass => an instance of Class
+every object in Ruby has it's own eigenclass => an instance of Class
 ```
 
-Why is this important? Because, however the metaclasses is basically invisible to Ruby, it takes an important part in lookup paths.
+Why is this important? Because, however the eigenclasses is basically invisible to Ruby, it takes an important part in lookup paths.
 
-When Ruby looks up a method a program is calling, it follows a basic chain (we will talk about it a bit later). Important is, that before the class the object inherits from, there is the object's metaclass. Now it is important that the closest class to an object is not it's class but it's metaclass.
+When Ruby looks up a method a program is calling, it follows a basic chain (we will talk about it a bit later). Important is, that before the class the object inherits from, there is the object's eigenclass. Now it is important that the closest class to an object is not it's class but it's eigenclass.
 
 So, back to the example we were talking about
 
@@ -423,23 +423,23 @@ A == scope
 # => true
 ```
 
-but cack to the original quieting ... where are we trying to define the method? In the context of the instance of the class A. The important part is _the instance of_ ... what is the closest class to instance (object)? As stated above ... it's metaclasses. From this point you should see that
+but cack to the original quieting ... where are we trying to define the method? In the context of the instance of the class A. The important part is _the instance of_ ... what is the closest class to instance (object)? As stated above ... it's eigenclasses. From this point you should see that
 
 ```
 there are no class methods in Ruby
 ```
 
-What could be called a class method is only an instance method defined on the metaclass associated with object that represents the class itself.
+What could be called a class method is only an instance method defined on the eigenclass associated with object that represents the class itself.
 
-So metaclass is some stealth object that we can not see? Not really. Ruby has concept to access metaclasses
+So eigenclass is some stealth object that we can not see? Not really. Ruby has concept to access eigenclasses
 
 ```ruby
-metaclass = class << some_object
+eigenclass = class << some_object
 	self
 end
 ```
 
-now that we can access metaclasses, let's see how we could define "class methods" (instance methods of metaclass)
+now that we can access eigenclasses, let's see how we could define "class methods" (instance methods of eigenclass)
 
 ```ruby
 class A
@@ -499,70 +499,10 @@ SomeClass -> Class -> Module -> Object -> BasicObject
 and for objects 
 
 ```
-object -> metaclass -> SomeClass -> Object -> BasicObject
+object (-> eigenclass )-> SomeClass -> Object -> BasicObject
 ```
 
-to see it in a more complex manner, let's take a look at this (diagram)[http://blog.madebydna.com/images/posts/entire_method_lookup.gif] from (Made by DNA)[http://blog.madebydna.com/all/code/2011/06/24/eigenclasses-demystified.html]
-
-Wait, wait!! What is a metaclass? Good question. Let's dig it out. Let me first state some basic statements
-
-
-Back to the example. As said many times before ... class is an object of class Class. So we could generalize it, let me show you this example
-
-```
-# Once again
-A = Class.new
-def A.call
-end
-
-# we could generalize as
-o = Object.new
-def o.some_method
-end
-```
-
-So what are we doing? We define a method _some\_method_ on an object. **What?** You said before that object define state and classes define behavior. How could we define method on an object? You are right, we did not.
-
-The example defines a method on a metaclass of the object. This metaclass lies between the object itself and the class, however it is invisible to Ruby. Let me show you
-
-
-There can be seen that we have two objects (representation of state) of the same class (behavior), but they both behave differently. That's because the lookup path of the method _meth_ looks like this
-
-```
-some_object -> methods of metaclass of some_object -> methods of the class of some_object (some_object.class)
-
-some_object inherits from it's metaclass than from it's class ....
-```
-
-To access metaclass we have spacial construct
-
-```ruby
-class << some_object
-end
-```
-
-and now let's take a look at the stealth metaclass
-
-```ruby
-o1 = Object.new
-
-metaclass = class << o1; self; end
-
-metaclass.class
-# => Class
-```
-
-let's take a look at this example
-
-```ruby
-class A
-  self
-end
-# => A
-
-```
-
-
+Important thing about eigenclasses is that they are not visible as classes of objects.
 
 ```ruby
 o1 = Object.new
@@ -586,9 +526,11 @@ o2.class
 # => Object
 ```
 
-This example shows that having two instances of same objects. Both can behave differently.   
+This example shows that having two instances of same objects. Both can behave differently. Because in the case of o1 the method is stored in the eigenclass, that is not accessible by o2.
 
+**Eigenclasses are used when a specific behavior of an object is expected**
 
+There is a nice [diagram](http://blog.madebydna.com/images/posts/entire_method_lookup.gif) to see the lookup path in a more complex manner. Created by [Made by DNA](http://blog.madebydna.com/all/code/2011/06/24/eigenclasses-demystified.html)
 
 
 
