@@ -377,7 +377,7 @@ end
 
 Where will Ruby define the method now?? It is a bit more complicated. To understand this, we have to explain something else first.
 
-### eigenclass
+### Eigenclass
 To understand how Ruby works, we have to understand what eigenclasses are. Let's start with simple definition
 
 ```
@@ -435,7 +435,7 @@ So eigenclass is some stealth object that we can not see? Not really. Ruby has c
 
 ```ruby
 eigenclass = class << some_object
-	self
+  self
 end
 ```
 
@@ -528,9 +528,11 @@ o2.class
 
 This example shows that having two instances of same objects. Both can behave differently. Because in the case of o1 the method is stored in the eigenclass, that is not accessible by o2.
 
-**Eigenclasses are used when a specific behavior of an object is expected**
+```
+Eigenclasses are used when a specific behavior of an object is expected
+```
 
-There is a nice [diagram](http://blog.madebydna.com/images/posts/entire_method_lookup.gif) to see the lookup path in a more complex manner. Created by [Made by DNA](http://blog.madebydna.com/all/code/2011/06/24/eigenclasses-demystified.html)
+There is a nice [diagram](http://blog.madebydna.com/images/posts/entire_method_lookup.gif) to see the lookup path in a more complex manner. Created by [Made by DNA](http://blog.madebydna.com/all/code/2011/06/24/eigenclasses-demystified.html).
 
 
 
