@@ -497,13 +497,13 @@ all those examples are identical.
 Now that you know where and how are methods defined, lets see how methods are looked up. Let's see how the class hierarchy looks for class
 
 ```
-SomeClass -> Class -> Module -> Object -> BasicObject
+SomeClass -> Class -> Module -> Object -> BasicObject # BasicObject only in 1.9
 ```
 
 and for objects 
 
 ```
-object -> SomeClass -> Object -> BasicObject
+object -> SomeClass -> Object -> BasicObject # BasicObject only in 1.9
 ```
 
 and there is a nice [diagram](http://blog.madebydna.com/images/posts/entire_method_lookup.gif) to see the lookup path. Created by [Made by DNA](http://blog.madebydna.com/all/code/2011/06/24/eigenclasses-demystified.html).
