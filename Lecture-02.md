@@ -159,7 +159,16 @@ C.call # => "called"
 D.call # => "called"
 ```
 
-In the example we defined 4 classes, with class method call that return string "called" all those 4 techniques are equivalent and you can mix them freely. 
+In the example we defined 4 classes, with class method call that return string "called" all those 4 techniques are equivalent and you can mix them freely.
+
+There we can see, that expression
+
+```ruby
+class A
+end
+```
+
+is nothing else than a simple way to access the object that represents the class.
 
 ### Inheritance
 One class can inherit from another. Ruby has only single-class inheritance - you can not inherit from multiple classes.
@@ -200,8 +209,113 @@ A.new.call
 # => "called"
 ```
 
-### Objects
-To create an object of some class it is used the method _new_ of that class.
+## Methods
+As everything else in Ruby even methods are objects of class _Method_.
+
+### Inspecting methods
+Ruby has powerful tools to introspect object. One of the cases is the list of methods of an objects. The list can be obtained simple by calling method _methods_.
+
+```ruby
+class A
+  def call
+  end
+end
+
+A.new.methods
+# => array of methods
+```
+
+What's this good for? Let's continue.
+
+### Extracting methods
+Sometimes it might be useful to pass around only a method instead of the whole object. Ruby lets you extract a method for later use.
+
+```ruby
+class A
+  def call(arg1)
+    self
+  end
+end
+
+meth = A.new.method(:call)
+# => #<Method: A#call>
+``` 
+
+This example shows, that we "extracted" method _call_ from class A. The method is bound to the instance of class A - the method will be evaluated in the context of the object. The method can be executed by calling _call_ method with appropriate arguments.
+
+```ruby
+meth.call("some string")
+# => #<A:some_number>
+```
+
+From the example is obvious, that the method is executed in the context of the object.
+
+### Checking method existence
+Because Ruby is very dynamic language, we can not be always sure what type of argument we receive. Usually the programmer does not care what class the argument is, but whether the argument response to some method. This is called Duck typing technique - we do not care what the object is, we only care whether it behaves as we expect.
+
+```ruby
+class A
+  def call
+  end
+end
+
+a = A.new
+
+a.respond_to?(:call)
+# => true
+
+a.respond_to?(:wtf)
+# => false
+```
+
+### Dynamic method calling
+```ruby
+class A
+  def call
+  end
+end
+
+A.new.call
+```
+
+This example shows how to call a method, but there is one big "but". We have to know the name of the methods beforehand ... in the time we write the code. What if we do not the method name and we need to call it. Do not be surprised, this is very common use-case in Ruby. The two call to methods _call_ are identical.
+
+```ruby
+class A
+  def call(arg1)
+  end
+end
+
+a = A.new
+a.call("some string")
+a.send(:call, "some string")
+```
+
+Well, not so identical. When you use the _send_ method on an object, you effectively bypass the access modifiers. This way a developer is allowed to call event protected or private methods.
+
+### Defining methods programmatically
+The way to define methods shown before is not the only one. We can also define in a more programmatically way. It makes sense. We can inspect methods of an object, we can extract methods of an object and also call methods of an object in a dynamic way.
+
+**Class.define_method is private**
+
+```ruby
+class A
+end
+
+a = A.new
+
+logic = Proc.new do
+  "data"
+end
+
+A.send(:define_method, :some_method_name, logic)
+
+a.some_method_name
+# => "data"
+``` 
+
+## Objects
+To create an object of some class it is used the method _new_ of respective class.
 
 ```ruby
 class Dog
@@ -209,7 +323,6 @@ end
 
 dog = Dog.new
 ```
-
 
 
 
