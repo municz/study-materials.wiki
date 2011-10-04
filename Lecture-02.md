@@ -490,7 +490,7 @@ end
 all those examples are identical.
 
 ### Method lookups
-Now that you know where and how are methods defined, lets see how methods are looked up. First let's see how the tree looks for a class
+Now that you know where and how are methods defined, lets see how methods are looked up. Let's see how the class hierarchy looks for class
 
 ```
 SomeClass -> Class -> Module -> Object -> BasicObject
@@ -499,8 +499,10 @@ SomeClass -> Class -> Module -> Object -> BasicObject
 and for objects 
 
 ```
-object (-> eigenclass )-> SomeClass -> Object -> BasicObject
+object -> SomeClass -> Object -> BasicObject
 ```
+
+and there is a nice [diagram](http://blog.madebydna.com/images/posts/entire_method_lookup.gif) to see the lookup path. Created by [Made by DNA](http://blog.madebydna.com/all/code/2011/06/24/eigenclasses-demystified.html).
 
 Important thing about eigenclasses is that they are not visible as classes of objects.
 
@@ -531,9 +533,6 @@ This example shows that having two instances of same objects. Both can behave di
 ```
 Eigenclasses are used when a specific behavior of an object is expected
 ```
-
-There is a nice [diagram](http://blog.madebydna.com/images/posts/entire_method_lookup.gif) to see the lookup path in a more complex manner. Created by [Made by DNA](http://blog.madebydna.com/all/code/2011/06/24/eigenclasses-demystified.html).
-
 
 
 
