@@ -20,7 +20,7 @@ require "somefile.rb"
 
 The file, if it is not absolute path, will be looked from paths contained in $: variable. $: is Array and user is free to add it's own paths or delete others. Required files are tracked in variable $". If a path is already in $", than it will not be required again. $" is also Array and user is free to modify it.
 ### Execution
-Every line in Ruby is just execution of some code. There is a top level context that is just simple instance of Object (required files are executed in this context).
+Every line in Ruby is an expression. That means that every line of Ruby is just executable code. There is a top level context that is just simple instance of Object (required files are executed in this context).
 
 For example:
 
@@ -47,7 +47,7 @@ end
 ## Class
 
 ### Open classes
-Unlike most languages, Ruby classes are open for modifications. This way programmer can modify behavior of classes defined by frameworks or Ruby itself.
+Unlike most languages, Ruby classes are open for modifications. This way programmer can modify behavior of classes defined by frameworks or Ruby itself. This technique is called [Monkey patching](http://en.wikipedia.org/wiki/Monkey_patch).
 
 ```ruby
 class Clazz
@@ -78,7 +78,7 @@ everything in Ruby is an object ... even a class. Don't you believe me? Try this
 ```ruby
 class A
   def self.call
-    "A"
+    "called"
   end
 end
 
@@ -86,21 +86,21 @@ class B
 end
 
 def B.call
-  "B"
+  "called"
 end
 
 C = Class.new
 
 class C
   def self.call
-    "C"
+    "called"
   end
 end
 
 D = Class.new
 
 def D.call
-  "D"
+  "called"
 end
 
 A.call # => "A"
@@ -108,3 +108,7 @@ B.call # => "B"
 C.call # => "C"
 D.call # => "D"
 ```
+
+In the example we defined 4 classes, with class method call that return string "called" all those 4 techniques are equivalent and you can mix them freely. 
+
+### Objects
