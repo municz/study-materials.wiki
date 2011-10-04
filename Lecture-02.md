@@ -70,7 +70,10 @@ puts var.inspect
 # => A
 ```
 
-In this example we get a return value. As we can see, it is a class A. How is that possible? The last line of a method is return value. Do you remember? Basically we can generalize to **last line of an expression is it's return value**.
+In this example we get a return value. As we can see, it is a class A. How is that possible? The last line of a method is return value. Do you remember? Basically we can generalize to 
+```
+last line of an expression is it's return value.
+```
 
 ### Context
 As said before, everything in executed in some context. This context is know as _current object_ and is always represented by **self**.
