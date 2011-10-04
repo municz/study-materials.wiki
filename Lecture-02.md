@@ -239,7 +239,7 @@ end
 
 meth = A.new.method(:call)
 # => #<Method: A#call>
-``` 
+```
 
 This example shows, that we "extracted" method _call_ from class A. The method is bound to the instance of class A - the method will be evaluated in the context of the object. The method can be executed by calling _call_ method with appropriate arguments.
 
@@ -269,6 +269,7 @@ a.respond_to?(:wtf)
 ```
 
 ### Dynamic method calling
+
 ```ruby
 class A
   def call
@@ -312,7 +313,7 @@ A.send(:define_method, :some_method_name, logic)
 
 a.some_method_name
 # => "data"
-``` 
+```
 
 ## Objects
 To create an object of some class it is used the method _new_ of respective class.
