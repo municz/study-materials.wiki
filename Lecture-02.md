@@ -1,6 +1,8 @@
 ## Basics
+
 ### Responsibility
 You should always have on mind that **with great power comes great responsibility**.
+
 ### Separating code into files
 In Ruby code can be separated into files. To load code from file use _require_
 
@@ -41,7 +43,9 @@ class B
 end
 # => Class
 ```
+
 ## Class
+
 ### Open classes
 Unlike most languages, Ruby classes are open for modifications. This way programmer can modify behavior of classes defined by frameworks or Ruby itself.
 
