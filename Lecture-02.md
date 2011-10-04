@@ -336,7 +336,7 @@ def A.call
 end
 ```
 
-and we said that this is possible because class are object of the class Class. But, what that means really? Let's take a look at this diagram
+and we said that this is possible because class are object of the class Class. But, what that means really? Let's take a look at this diagram (http://ruby-doc.org/core/Class.html) - class in parenthesis are meta-classes and vertical lines represent inheritance.
 
 ```
                          +---------+             +-...
