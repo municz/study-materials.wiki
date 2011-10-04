@@ -434,9 +434,13 @@ What could be called a class method is only an instance method defined on the ei
 So eigenclass is some stealth object that we can not see? Not really. Ruby has concept to access eigenclasses
 
 ```ruby
+# 1.8 and 1.9
 eigenclass = class << some_object
   self
 end
+
+# 1.9
+eigenclass = some_object.singleton_class
 ```
 
 now that we can access eigenclasses, let's see how we could define "class methods" (instance methods of eigenclass)
