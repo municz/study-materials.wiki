@@ -325,6 +325,42 @@ end
 dog = Dog.new
 ```
 
+### Method lookups
+
+When talking about classes we defined new methods this way
+
+```ruby
+A = Class.new
+
+def A.call
+end
+```
+
+and we said that this is possible because class are object of the class Class. But, what that means really? Let's take a look at this diagram
+
+```
+                         +---------+             +-...
+                         |         |             |
+         BasicObject-----|-->(BasicObject)-------|-...
+             ^           |         ^             |
+             |           |         |             |
+          Object---------|----->(Object)---------|-...
+             ^           |         ^             |
+             |           |         |             |
+             +-------+   |         +--------+    |
+             |       |   |         |        |    |
+             |    Module-|---------|--->(Module)-|-...
+             |       ^   |         |        ^    |
+             |       |   |         |        |    |
+             |     Class-|---------|---->(Class)-|-...
+             |       ^   |         |        ^    |
+             |       +---+         |        +----+
+             |                     |
+obj--->OtherClass---------->(OtherClass)-----------...
+```
+
+
+
 
 
 
