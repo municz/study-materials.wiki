@@ -431,7 +431,7 @@ there are no class methods in Ruby
 
 What could be called a class method is only an instance method defined on the metaclass associated with object that represents the class itself.
 
-So metaclass is some stealth object that we can not see? Not really. Ruby has concept to access metaclasses in a simple way.
+So metaclass is some stealth object that we can not see? Not really. Ruby has concept to access metaclasses
 
 ```ruby
 metaclass = class << some_object
@@ -439,31 +439,70 @@ metaclass = class << some_object
 end
 ```
 
+now that we can access metaclasses, let's see how we could define "class methods" (instance methods of metaclass)
+
+```ruby
+class A
+  def self.call
+    "called"
+  end
+end
+
+class B
+  class << self
+    def call
+      "called"
+    end
+  end
+end
+
+class C
+end
+
+class << C
+  def call
+    "called"
+  end
+end
+
+D = Class.new
+class << D
+  def call
+    "called"
+  end
+end
+
+E = Class.new
+def E.call
+  "called"
+end
+
+F = Class.new
+class F
+  class << self
+    def call
+      "called"
+    end
+  end
+end
+```
+
+all those examples are identical.
+
 ### Method lookups
-
+Now that you know where and how are methods defined, lets see how methods are looked up. First let's see how the tree looks for a class
 
 ```
-                         +---------+             +-...
-                         |         |             |
-         BasicObject-----|-->(BasicObject)-------|-...
-             ^           |         ^             |
-             |           |         |             |
-          Object---------|----->(Object)---------|-...
-             ^           |         ^             |
-             |           |         |             |
-             +-------+   |         +--------+    |
-             |       |   |         |        |    |
-             |    Module-|---------|--->(Module)-|-...
-             |       ^   |         |        ^    |
-             |       |   |         |        |    |
-             |     Class-|---------|---->(Class)-|-...
-             |       ^   |         |        ^    |
-             |       +---+         |        +----+
-             |                     |
-obj--->OtherClass---------->(OtherClass)-----------...
+SomeClass -> Class -> Module -> Object -> BasicObject
 ```
 
-or a more readable one http://blog.madebydna.com/images/posts/entire_method_lookup.gif from (Made by DNA)[http://blog.madebydna.com/all/code/2011/06/24/eigenclasses-demystified.html]
+and for objects 
+
+```
+object -> metaclass -> SomeClass -> Object -> BasicObject
+```
+
+to see it in a more complex manner, let's take a look at this (diagram)[http://blog.madebydna.com/images/posts/entire_method_lookup.gif] from (Made by DNA)[http://blog.madebydna.com/all/code/2011/06/24/eigenclasses-demystified.html]
 
 Wait, wait!! What is a metaclass? Good question. Let's dig it out. Let me first state some basic statements
 
