@@ -120,7 +120,7 @@ Clazz.new.call()
 People unfamiliar with Ruby might ask, why is the precedent example valid and the answer is simple:
 
 ```
-classes are objects
+classes are instances of class Class
 ```
 
 everything in Ruby is an object ... even a class. Don't you believe me? Try this example:
@@ -161,15 +161,6 @@ D.call # => "called"
 
 In the example we defined 4 classes, with class method call that return string "called" all those 4 techniques are equivalent and you can mix them freely.
 
-There we can see, that expression
-
-```ruby
-class A
-end
-```
-
-is nothing else than a simple way to access the object that represents the class.
-
 ### Inheritance
 One class can inherit from another. Ruby has only single-class inheritance - you can not inherit from multiple classes.
 
@@ -209,6 +200,16 @@ A.new.call
 # => "called"
 ```
 
+### Class name
+Ruby let us get the name of class by calling method _name_ of the class.
+
+```ruby
+Array.name
+# => "Array"
+
+[].class.name
+# => "Array"
+```
 ## Methods
 As everything else in Ruby even methods are objects of class _Method_.
 
@@ -316,6 +317,15 @@ a.some_method_name
 ```
 
 ## Objects
+What is an object? Let's simplify it ... and show you as a contrast to classes
+
+```
+objects define state x classes define behavior
+```
+
+Object are complements to classes. We define some behavior as a class, then creating an object of the class that holds some state. Every object has to be of some class. 
+
+### Creating new object
 To create an object of some class it is used the method _new_ of respective class.
 
 ```ruby
@@ -325,18 +335,112 @@ end
 dog = Dog.new
 ```
 
-### Method lookups
-
-When talking about classes we defined new methods this way
+### Defining methods
+Previously we defined many methods in simple and fancy styles. But let's get back to the core and try to define a method
 
 ```ruby
-A = Class.new
-
-def A.call
+class A
+  def call
+  end
 end
 ```
 
-and we said that this is possible because class are object of the class Class. But, what that means really? Let's take a look at this diagram (http://ruby-doc.org/core/Class.html) - class in parenthesis are meta-classes and vertical lines represent inheritance.
+here we use _def_ keyword to define method. Where will _def_ define the method? The answer is simple and complex
+
+```
+def defines method into the nearest class
+```
+
+So in the previous example the nearest class is A. That is obvious from next example when we inspect the self inside the class.
+
+```ruby
+var = class A; self; end
+
+var.class
+# => Class
+var.name
+# => "A"
+
+A.new.call
+# => "string"
+```
+
+Now let's try to define a class method.
+
+```ruby
+class A
+  def self.call
+    "string"
+  end
+end
+```
+
+Where will Ruby define the method now?? It is a bit more complicated. To understand this, we have to explain something else first.
+
+### Metaclass
+To understand how Ruby works, we have to understand what metaclasses are. Let's start with simple definition
+
+```
+every object in Ruby has it's own metaclass => an instance of Class
+```
+
+Why is this important? Because, however the metaclasses is basically invisible to Ruby, it takes an important part in lookup paths.
+
+When Ruby looks up a method a program is calling, it follows a basic chain (we will talk about it a bit later). Important is, that before the class the object inherits from, there is the object's metaclass. Now it is important that the closest class to an object is not it's class but it's metaclass.
+
+So, back to the example we were talking about
+
+```ruby
+class A
+  def self.call
+    "string"
+  end
+end
+```
+
+to see it more clearly we can rewrite this example identically as
+
+```ruby
+class A
+end
+
+def A.call
+  "string"
+end
+```
+
+these two expressions are identical. To understand why it is important to understand this
+
+```ruby
+class A
+end
+
+scope = class A
+  self
+end
+
+A == scope
+# => true
+```
+
+but cack to the original quieting ... where are we trying to define the method? In the context of the instance of the class A. The important part is _the instance of_ ... what is the closest class to instance (object)? As stated above ... it's metaclasses. From this point you should see that
+
+```
+there are no class methods in Ruby
+```
+
+What could be called a class method is only an instance method defined on the metaclass associated with object that represents the class itself.
+
+So metaclass is some stealth object that we can not see? Not really. Ruby has concept to access metaclasses in a simple way.
+
+```ruby
+metaclass = class << some_object
+	self
+end
+```
+
+### Method lookups
+
 
 ```
                          +---------+             +-...
@@ -359,10 +463,101 @@ and we said that this is possible because class are object of the class Class. B
 obj--->OtherClass---------->(OtherClass)-----------...
 ```
 
+or a more readable one http://blog.madebydna.com/images/posts/entire_method_lookup.gif from (Made by DNA)[http://blog.madebydna.com/all/code/2011/06/24/eigenclasses-demystified.html]
+
+Wait, wait!! What is a metaclass? Good question. Let's dig it out. Let me first state some basic statements
+
+
+Back to the example. As said many times before ... class is an object of class Class. So we could generalize it, let me show you this example
+
+```
+# Once again
+A = Class.new
+def A.call
+end
+
+# we could generalize as
+o = Object.new
+def o.some_method
+end
+```
+
+So what are we doing? We define a method _some\_method_ on an object. **What?** You said before that object define state and classes define behavior. How could we define method on an object? You are right, we did not.
+
+The example defines a method on a metaclass of the object. This metaclass lies between the object itself and the class, however it is invisible to Ruby. Let me show you
+
+
+There can be seen that we have two objects (representation of state) of the same class (behavior), but they both behave differently. That's because the lookup path of the method _meth_ looks like this
+
+```
+some_object -> methods of metaclass of some_object -> methods of the class of some_object (some_object.class)
+
+some_object inherits from it's metaclass than from it's class ....
+```
+
+To access metaclass we have spacial construct
+
+```ruby
+class << some_object
+end
+```
+
+and now let's take a look at the stealth metaclass
+
+```ruby
+o1 = Object.new
+
+metaclass = class << o1; self; end
+
+metaclass.class
+# => Class
+```
+
+let's take a look at this example
+
+```ruby
+class A
+  self
+end
+# => A
+
+```
+
+
+
+```ruby
+o1 = Object.new
+
+def o1.meth
+  "string"
+end
+
+o1.meth
+# => "string"
+
+o1.class
+# => Object
+
+o2 = Object.new
+
+o2.meth
+# => undefined method `meth`
+
+o2.class
+# => Object
+```
+
+This example shows that having two instances of same objects. Both can behave differently.   
 
 
 
 
 
 
-http://blog.madebydna.com/all/code/2011/06/24/eigenclasses-demystified.html
+
+
+
+
+
+
+
