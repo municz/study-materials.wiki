@@ -17,4 +17,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 ### Lecture 02 - Advanced Ruby
 
 [[Lecture 02]]
-## Extras
+
+### Lecture 04 - Introduction to Ruby On Rails
+
+[[Lecture 04]]
