@@ -18,6 +18,11 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 [[Lecture 02]]
 
+### Lecture 03 - Git & Github
+
+[Pro Git](http://progit.org/)
+[GitHub](http://help.github.com/)
+
 ### Lecture 04 - Introduction to Ruby On Rails
 
 [[Lecture 04]]
