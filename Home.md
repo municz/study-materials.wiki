@@ -27,3 +27,9 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 ### Lecture 04 - Introduction to Ruby On Rails
 
 [[Lecture 04]]
+
+[Ruby on Rails Guides](http://guides.rubyonrails.org)
+
+[Ruby on Rails Tutorial - Learn Rails by Example](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book)
+
+[Railscasts](http://railscasts.com)
