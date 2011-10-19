@@ -34,4 +34,4 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 [Railscasts](http://railscasts.com)
 
-[Rails On Rails API documentation](http://api.rubyonrails.org/)
+[Rails on Rails API documentation](http://api.rubyonrails.org/)
