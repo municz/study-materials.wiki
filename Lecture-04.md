@@ -14,4 +14,5 @@ During the lecture will be demonstrated each odd part of [Rails MVC architecture
 
 * [Rails For Zombies](http://railsforzombies.org) -- Interactive way to learn basic of Ruby on Rails
 * [Ruby on Rails Tutorial - Learn Rails by Example](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book) -- Very detailed tutorial with explained wide parts of Ruby on Rails by examples
+* [Rails 3 Cheat Sheets](http://blog.envylabs.com/Rails_3_Cheat_Sheets.pdf) -- Useful view on the most used methods and techniques in Rails (just Bundler's part is a bit out-dated)
 * [Railscasts](http://railscasts.com) -- mainly free videocasts about wide topics around Ruby On Rails
