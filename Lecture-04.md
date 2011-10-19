@@ -12,6 +12,6 @@ This lecture is based mainly on the guide [Getting Started with Rails](http://gu
 
 During the lecture will be demonstrated each odd part of [Rails MVC architecture](http://upload.wikimedia.org/wikibooks/en/0/0a/Mvc_rails.jpg). For further and deeper reading about Ruby On Rails we recommend to take a look at the following list of additional resources about Ruby On Rails which can help you in understanding or expending knowledge:
 
-* [Rails For Zombies](http://railsforzombies.org) -- Interactive way to learn basic of Ruby On Rails
-* [Ruby on Rails Tutorial - Learn Rails by Example](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book) -- Very detailed tutorial with explained wide parts of Ruby On Rails by examples
+* [Rails For Zombies](http://railsforzombies.org) -- Interactive way to learn basic of Ruby on Rails
+* [Ruby on Rails Tutorial - Learn Rails by Example](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book) -- Very detailed tutorial with explained wide parts of Ruby on Rails by examples
 * [Railscasts](http://railscasts.com) -- mainly free videocasts about wide topics around Ruby On Rails
