@@ -35,3 +35,5 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 [Railscasts](http://railscasts.com)
 
 [Rails on Rails API documentation](http://api.rubyonrails.org/)
+
+[Bundler: The best way to manage Ruby applications](http://gembundler.com)
