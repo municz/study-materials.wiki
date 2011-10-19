@@ -39,3 +39,5 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 [Rails 3 Cheat Sheets](http://blog.envylabs.com/Rails_3_Cheat_Sheets.pdf)
 
 [Bundler: The best way to manage Ruby applications](http://gembundler.com)
+
+[Developing Rails applications in Rails (free video lectures from Stanford)](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=WebApplications)
