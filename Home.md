@@ -36,4 +36,6 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 [Rails on Rails API documentation](http://api.rubyonrails.org/)
 
+[Rails 3 Cheat Sheets](http://blog.envylabs.com/Rails_3_Cheat_Sheets.pdf)
+
 [Bundler: The best way to manage Ruby applications](http://gembundler.com)
