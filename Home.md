@@ -33,3 +33,5 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 [Ruby on Rails Tutorial - Learn Rails by Example](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book)
 
 [Railscasts](http://railscasts.com)
+
+[Rails On Rails API documentation](http://api.rubyonrails.org/)
