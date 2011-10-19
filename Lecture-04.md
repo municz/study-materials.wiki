@@ -1,6 +1,6 @@
 ## About Ruby On Rails
 * http://www.rubyonrails.org
-* Created by David Heinemereier aka DHH in July 2004 by extracting code from a famous project management tool [Basecamp](http://basecamphq.com/)
+* Created by David Heinemeier Hansson aka DHH in July 2004 by extracting code from a famous project management tool [Basecamp](http://basecamphq.com/)
 * Ruby On Rails is a web application framework written in Ruby and uses power of Ruby (meta-programming, duck-typing and so on) strongly
 * [Model-View-Controller](http://en.wikipedia.org/wiki/Model–view–controller) architecture
 * String opinionated software (The Rails Way)
