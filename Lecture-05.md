@@ -157,7 +157,7 @@ Sound
 
 ##### Structure
 
-```
+```gherkin
 As <role>
 I want to <feature>
 So that <business value>
@@ -165,7 +165,7 @@ So that <business value>
 
 ##### Examples
 
-```cucumber
+```gherkin
 As a manager
 I want to create pie-chart
 So that I can show it at the annual meeting.
@@ -178,7 +178,7 @@ I want to create it                                <feature>
 
 ### Scenarios
 
-```cucumber
+```gherkin
 Scenario: pie-chart generating
   Given I have a spreadsheet:
   | Developers | LOC/day |
