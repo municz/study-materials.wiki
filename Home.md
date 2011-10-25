@@ -7,7 +7,6 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 ## Lecture materials
 
 ### Lecture 01 - Introduction to Ruby
-
 * [[Lecture 01 - Outline]]
 * [[Ruby Code Style]]
 
@@ -20,7 +19,6 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 [[Lecture 02]]
 
 ### Lecture 03 - Git & Github
-
 * [Pro Git](http://progit.org/)
 * [How to work with GitHub and Git](http://help.github.com/)
 
@@ -40,3 +38,6 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 ### Lecture 05 - Testing
 
 [[Lecture 05]]
+
+#### Additional materials
+* [RSpec documentation](https://www.relishapp.com/rspec)
