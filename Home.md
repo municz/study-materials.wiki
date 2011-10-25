@@ -1,8 +1,7 @@
 This wiki page should serve as the main source of information for Ruby at FI MUNI.
 
 ## Study materials
-
-[[Literature]]
+* [[Literature]]
 
 ## Lecture materials
 
@@ -27,15 +26,14 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 #### Additional materials
 * [Ruby on Rails Guides](http://guides.rubyonrails.org)
 * [Ruby on Rails Tutorial - Learn Rails by Example](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book)
+* [Developing Rails applications in Rails (free video lectures from Stanford)](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=WebApplications)
 * [Railscasts](http://railscasts.com)
 * [Rails on Rails API documentation](http://api.rubyonrails.org/)
 * [Rails 3 Cheat Sheets](http://blog.envylabs.com/Rails_3_Cheat_Sheets.pdf)
 * [Bundler: The best way to manage Ruby applications](http://gembundler.com)
-* [Developing Rails applications in Rails (free video lectures from Stanford)](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=WebApplications)
 
 ### Lecture 05 - Testing
-
-[[Lecture 05]]
+* [[Lecture 05]]
 
 #### Additional materials
 * [RSpec documentation](https://www.relishapp.com/rspec)
