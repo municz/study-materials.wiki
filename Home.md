@@ -7,7 +7,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 ## Lecture materials
 
 ### Lecture 01 - Introduction to Ruby
-* [[Lecture 01 - Outline]]
+* [[Lecture 01]]
 * [[Ruby Code Style]]
 
 #### Additional materials
