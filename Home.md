@@ -5,14 +5,15 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 [[Literature]]
 
 ## Lecture materials
+
 ### Lecture 01 - Introduction to Ruby
-[[Lecture 01 - Outline]]
 
-[[Ruby Code Style]]
+* [[Lecture 01 - Outline]]
+* [[Ruby Code Style]]
 
-[Interactive Ruby Console](http://tryruby.org/)
-
-[How to work with GitHub and Git](http://help.github.com/)
+#### Additional materials
+* [Interactive Ruby Console](http://tryruby.org/)
+* [Read Ruby 1.9](http://ruby.runpaint.org/)
 
 ### Lecture 02 - Advanced Ruby
 
@@ -20,24 +21,22 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ### Lecture 03 - Git & Github
 
-[Pro Git](http://progit.org/)
-
-[GitHub](http://help.github.com/)
+* [Pro Git](http://progit.org/)
+* [How to work with GitHub and Git](http://help.github.com/)
 
 ### Lecture 04 - Introduction to Ruby On Rails
 
 [[Lecture 04]]
 
-[Ruby on Rails Guides](http://guides.rubyonrails.org)
+#### Additional materials
+* [Ruby on Rails Guides](http://guides.rubyonrails.org)
+* [Ruby on Rails Tutorial - Learn Rails by Example](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book)
+* [Railscasts](http://railscasts.com)
+* [Rails on Rails API documentation](http://api.rubyonrails.org/)
+* [Rails 3 Cheat Sheets](http://blog.envylabs.com/Rails_3_Cheat_Sheets.pdf)
+* [Bundler: The best way to manage Ruby applications](http://gembundler.com)
+* [Developing Rails applications in Rails (free video lectures from Stanford)](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=WebApplications)
 
-[Ruby on Rails Tutorial - Learn Rails by Example](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book)
+### Lecture 05 - Testing
 
-[Railscasts](http://railscasts.com)
-
-[Rails on Rails API documentation](http://api.rubyonrails.org/)
-
-[Rails 3 Cheat Sheets](http://blog.envylabs.com/Rails_3_Cheat_Sheets.pdf)
-
-[Bundler: The best way to manage Ruby applications](http://gembundler.com)
-
-[Developing Rails applications in Rails (free video lectures from Stanford)](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=WebApplications)
+[[Lecture 05]]
