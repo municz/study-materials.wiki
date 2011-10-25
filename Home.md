@@ -15,16 +15,14 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * [Read Ruby 1.9](http://ruby.runpaint.org/)
 
 ### Lecture 02 - Advanced Ruby
-
-[[Lecture 02]]
+* [[Lecture 02]]
 
 ### Lecture 03 - Git & Github
 * [Pro Git](http://progit.org/)
 * [How to work with GitHub and Git](http://help.github.com/)
 
 ### Lecture 04 - Introduction to Ruby On Rails
-
-[[Lecture 04]]
+* [[Lecture 04]]
 
 #### Additional materials
 * [Ruby on Rails Guides](http://guides.rubyonrails.org)
