@@ -91,6 +91,18 @@ RSpec is a BDD (Behaviour-Driven Development) tool written in Ruby. It was creat
 * nesting
 
 ```ruby
+describe Passport do
+  it 'is valid' do
+    Passport.new.valid?.should be_true # alternative option (and much better) is Passport.new.should be_valid
+  end
+end
+```
+
+The whole code is _spec_ and _example_ is the part starting with `it`.
+
+#### Example
+
+```ruby
 describe Neutrino do
   # In this case RSpec creates automatically subject with an instance of the described class by default.
   # So we can miss this code normally
@@ -242,13 +254,3 @@ end
 
 ### Why should we test?
 "Because we are people"
-
-```ruby
-describe Passport do
-  it 'is valid?' do
-    Passport.new.valid?.should be_true # alternative option (and much better) is Passport.new.should be_valid
-  end
-end
-```
-
-The whole code is _spec_ and _example_ is the part starting with `it`.
