@@ -37,3 +37,6 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 #### Additional materials
 * [RSpec documentation](https://www.relishapp.com/rspec)
+* [Cucumber documentation](https://www.relishapp.com/cucumber/cucumber)
+* [Cucumber features documentation](https://www.relishapp.com/cucumber/cucumber-features)
+* [Capybara documentation](https://github.com/jnicklas/capybara/blob/master/README.rdoc)
