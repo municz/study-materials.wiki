@@ -165,7 +165,7 @@ Sound
 
 * BDD for acceptance tests
 * Gherkin - business readable and domain specific language
-* Orientation on the communication with stakeholder, focusing on the problem domain
+* Orientation on the communication with stakeholders, focusing on the problem domain
 
 #### Narrative
 
