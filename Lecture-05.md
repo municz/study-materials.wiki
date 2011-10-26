@@ -84,8 +84,10 @@ end
 
 ### RSpec
 
+RSpec is a BDD (Behaviour-Driven Development) tool written in Ruby. It was created by Steven R. Baker and now is maintained mainly by David Chelimsky. It is an alternative to Test::Unit (RSpec is build as an extension of this one) included in Ruby and their purpose is quite similar. The code written using RSpec is called _spec_ that contain _example(s)_. Both words (_spec_ and _example_) are synonyms for _test_.
+
 * BDD alternative to xUnit
-* should instead of assert
+* `should` instead of `assert`
 * nesting
 
 ```ruby
@@ -240,10 +242,6 @@ end
 
 ### Why should we test?
 "Because we are people"
-
-### RSpec
-
-RSpec is a BDD (Behaviour-Driven Development) tool written in Ruby. It was created by Steven R. Baker and now is maintained mainly by David Chelimsky. It is an alternative to Test::Unit (RSpec is build as an extension of this one) included in Ruby and their purpose is quite similar. The code written using RSpec is called _spec_ than contain _example(s)_. Both words (_spec_ and _example_) are synonyms for _test_.
 
 ```ruby
 describe Passport do
