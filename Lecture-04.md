@@ -4,7 +4,7 @@
 * Ruby On Rails is a web application framework written in Ruby and uses power of Ruby (meta-programming, duck-typing and so on) strongly
 * [Model-View-Controller](http://en.wikipedia.org/wiki/Model–view–controller) architecture
 * String opinionated software (The Rails Way), no each Ruby developer likes Rails
-* Magic -- Sometimes it's not clear what, how and why happens inside Rails
+* Magic &ndash; Sometimes it's not clear what, how and why happens inside Rails
 * Rails philosophy is based on [Don't Repeat Yourself](http://en.wikipedia.org/wiki/Don't_repeat_yourself) (DRY), [Convention over configuration](http://en.wikipedia.org/wiki/Convention_over_configuration) (CoC) and [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) (Representational state tranfer)
 
 ### Lecture
