@@ -9,7 +9,7 @@
 
 ### Rails architecture
 
-Ruby on Rails is based on the model-view-controller architecture which is composed the following way:
+Ruby on Rails is based on the model-view-controller architecture which is composed of several components by the following way:
 
 ![Rails 3.1 architecture](images/rails-architecture.png)
 
