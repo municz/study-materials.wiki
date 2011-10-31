@@ -3,8 +3,8 @@
 * Created by David Heinemeier Hansson aka DHH in July 2004 by extracting code from a famous project management tool [Basecamp](http://basecamphq.com/)
 * Written in Ruby and using strongly power of Ruby (meta-programming, duck-typing and so on)
 * [Model-View-Controller](http://en.wikipedia.org/wiki/Model–view–controller) architecture
-* String opinionated software (The Rails Way), no each Ruby developer likes Rails
-* Magic &ndash; Sometimes it's not clear what, how and why happens inside Rails
+* Strong opinionated software (The Rails Way), no each Ruby developer likes Rails
+* Magic &ndash; less code => maximum effect => sometimes it isn't clear what, how and why that happens inside Rails
 * Rails philosophy is based on [Don't Repeat Yourself](http://en.wikipedia.org/wiki/Don't_repeat_yourself) (DRY), [Convention over configuration](http://en.wikipedia.org/wiki/Convention_over_configuration) (CoC) and [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) (Representational state tranfer)
 
 ### Rails architecture
