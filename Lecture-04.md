@@ -8,6 +8,9 @@
 * Rails philosophy is based on [Don't Repeat Yourself](http://en.wikipedia.org/wiki/Don't_repeat_yourself) (DRY), [Convention over configuration](http://en.wikipedia.org/wiki/Convention_over_configuration) (CoC) and [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) (Representational state tranfer)
 
 ### Rails architecture
+
+Ruby on Rails is based on the model-view-controller architecture which is composed the following way:
+
 ![Rails 3.1 architecture](images/rails-architecture.png)
 
 #### Components of Rails
