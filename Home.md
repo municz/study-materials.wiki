@@ -35,6 +35,9 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 ### Lecture 05 - Testing
 * [[Lecture 05]]
 
+### Lecture 09 - Deployment
+* [Karmi's lecture](https://github.com/karmi/rails-deployment-setups-sprinkle)
+
 ### Lecture 10 - JRuby
 * [Headius' lecture](https://github.com/downloads/municz/study-materials/Masaryk%20University%202011%20-%20JRuby.pdf)
 
