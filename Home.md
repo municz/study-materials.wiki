@@ -35,14 +35,14 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 ### Lecture 05 - Testing
 * [[Lecture 05]]
 
-### Lecture 09 - Deployment
-* [Karmi's lecture](https://github.com/karmi/rails-deployment-setups-sprinkle)
-
-### Lecture 10 - JRuby
-* [Headius' lecture](https://github.com/downloads/municz/study-materials/Masaryk%20University%202011%20-%20JRuby.pdf)
-
 #### Additional materials
 * [RSpec documentation](https://www.relishapp.com/rspec)
 * [Cucumber documentation](https://www.relishapp.com/cucumber/cucumber)
 * [Cucumber features documentation](https://www.relishapp.com/cucumber/cucumber-features)
 * [Capybara documentation](https://github.com/jnicklas/capybara/blob/master/README.rdoc)
+
+### Lecture 09 - Deployment
+* [Karmi's lecture](https://github.com/karmi/rails-deployment-setups-sprinkle)
+
+### Lecture 10 - JRuby
+* [Headius' lecture](https://github.com/downloads/municz/study-materials/Masaryk%20University%202011%20-%20JRuby.pdf)
