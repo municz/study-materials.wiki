@@ -41,8 +41,20 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * [Cucumber features documentation](https://www.relishapp.com/cucumber/cucumber-features)
 * [Capybara documentation](https://github.com/jnicklas/capybara/blob/master/README.rdoc)
 
-### Lecture 09 - Deployment
+### Lecture 06 - Ruby on Rails II
+
+### Lecture 07 - Sinatra
+
+### Lecture 08 - Deployment, devops
 * [Karmi's lecture](https://github.com/karmi/rails-deployment-setups-sprinkle)
+
+### Lecture 09 - EventMachine
+* [Presentation](http://presentations.marekjelen.cz/em.html)
 
 ### Lecture 10 - JRuby
 * [Headius' lecture](https://github.com/downloads/municz/study-materials/Masaryk%20University%202011%20-%20JRuby.pdf)
+
+### Lecture 11 - Ruby in wild
+* [Presentation](http://presentations.marekjelen.cz/usage.html)
+
+### Lecture 12 - Development tools
