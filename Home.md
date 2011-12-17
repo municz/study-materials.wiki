@@ -42,6 +42,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * [Capybara documentation](https://github.com/jnicklas/capybara/blob/master/README.rdoc)
 
 ### Lecture 06 - Ruby on Rails II
+See lecture 04.
 
 ### Lecture 07 - Sinatra
 
