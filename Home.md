@@ -51,9 +51,11 @@ See lecture 04.
 
 ### Lecture 09 - EventMachine
 * [Presentation](http://presentations.marekjelen.cz/em.html)
+* [Official website](http://rubyeventmachine.com)
 
 ### Lecture 10 - JRuby
 * [Headius' lecture](https://github.com/downloads/municz/study-materials/Masaryk%20University%202011%20-%20JRuby.pdf)
+* [Official website](http://jruby.org)
 
 ### Lecture 11 - Ruby in wild
 * [Presentation](http://presentations.marekjelen.cz/usage.html)
