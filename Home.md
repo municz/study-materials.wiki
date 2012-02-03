@@ -13,12 +13,18 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * [Interactive Ruby Console](http://tryruby.org/)
 * [Read Ruby 1.9](http://ruby.runpaint.org/)
 
+***
+
 ### Lecture 02 - Advanced Ruby
 * [[Lecture 02]]
+
+***
 
 ### Lecture 03 - Git & Github
 * [Pro Git](http://progit.org/)
 * [How to work with GitHub and Git](http://help.github.com/)
+
+***
 
 ### Lecture 04 - Introduction to Ruby On Rails
 * [[Lecture 04]]
@@ -30,7 +36,8 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * [Railscasts](http://railscasts.com)
 * [Rails on Rails API documentation](http://api.rubyonrails.org/)
 * [Rails 3 Cheat Sheets](http://blog.envylabs.com/Rails_3_Cheat_Sheets.pdf)
-* [Bundler: The best way to manage Ruby applications](http://gembundler.com)
+
+***
 
 ### Lecture 05 - Testing
 * [[Lecture 05]]
@@ -40,24 +47,42 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * [Cucumber documentation](https://www.relishapp.com/cucumber/cucumber)
 * [Cucumber features documentation](https://www.relishapp.com/cucumber/cucumber-features)
 * [Capybara documentation](https://github.com/jnicklas/capybara/blob/master/README.rdoc)
+* [Presentation explaining RSpec and BDD](https://speakerd.s3.amazonaws.com/presentations/4ea53206ca1be0005100b848/LRUG_RSpec_talk.pdf)
+* [Specification from business point of view](http://specificationbyexample.com/)
+
+***
 
 ### Lecture 06 - Ruby on Rails II
 See lecture 04.
 
+***
+
 ### Lecture 07 - Sinatra
+
+***
 
 ### Lecture 08 - Deployment, devops
 * [Karmi's lecture](https://github.com/karmi/rails-deployment-setups-sprinkle)
 
+***
+
 ### Lecture 09 - EventMachine
 * [Presentation](http://presentations.marekjelen.cz/em.html)
-* [Official website](http://rubyeventmachine.com)
+
+***
 
 ### Lecture 10 - JRuby
+* [JRuby.org](http://jruby.org)
 * [Headius' lecture](https://github.com/downloads/municz/study-materials/Masaryk%20University%202011%20-%20JRuby.pdf)
-* [Official website](http://jruby.org)
+
+***
 
 ### Lecture 11 - Ruby in wild
 * [Presentation](http://presentations.marekjelen.cz/usage.html)
 
+***
+
 ### Lecture 12 - Development tools
+* [RubyMine](http://www.jetbrains.com/ruby/)
+* [Vim](http://www.vim.org/)
+* [TextMate](http://macromates.com/)
