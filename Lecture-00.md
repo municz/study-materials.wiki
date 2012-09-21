@@ -28,10 +28,10 @@
 * ruby --help
 * [RVM](https://rvm.io)/[rbenv](https://github.com/sstephenson/rbenv) - getting different versions of ruby and libraries
 ```
-rvm install ruby-1.9.2
-rvm use ruby-1.9.2
+rvm install ruby-1.9.3
+rvm use ruby-1.9.3
 rvm gemset create fimu
-rvm 1.9.2@fimu
+rvm 1.9.3@fimu
 ```
 * RubyGems - sharing the libraries with the rest of the world
 ```
