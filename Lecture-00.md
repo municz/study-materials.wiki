@@ -9,12 +9,12 @@
 * the class name is always CamelCase and method name snake_case
 * writing callbacks is natural
 * [] + [] = []
-* writing tests is obvious thing to do
-* there is one specification but more implementations
+* writing tests is obvious thing to do (and necessary?)
+* there is one reference implementation and more other implementations (+ ISO specification)
 
 #### What's written in Ruby?
 
-* languages: Ruby (Rubinius)
+* languages: Ruby (Rubinius), compilers (LessJS)
 * web apps: Github, Twitter
 * dev ops tools: Puppet/Chef/Vagrant
 * cloud platforms: OpenShift
