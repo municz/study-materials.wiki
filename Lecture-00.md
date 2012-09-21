@@ -17,7 +17,8 @@
 * languages: Ruby (Rubinius)
 * web apps: Github, Twitter
 * dev ops tools: Puppet/Chef/Vagrant
-* clouds: OpenShift, DeltaCloud
+* cloud platforms: OpenShift
+* cloud management: DeltaCloud
 * VIM/Emacs scripts
 * static pages generators - Jekyll
 * programming tools
