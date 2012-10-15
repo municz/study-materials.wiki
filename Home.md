@@ -25,6 +25,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ### Lecture 03 - Git & Github
 * [Pro Git](http://progit.org/)
+* [Pro Git (in Czech)](http://knihy.nic.cz/files/nic/edice/scott_chacon_pro_git.pdf)
 * [Git In The Trenches](http://cbx33.github.com/gitt/intro.html)
 * [How to work with GitHub and Git](http://help.github.com/)
 
