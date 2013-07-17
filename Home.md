@@ -5,10 +5,12 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ## Lecture materials
 
-### Lecture 00 - Motivation 
+### Lecture 00 - Motivation (Ivan&Marek)
 * [[Lecture 00]]
 
-### Lecture 01 - Introduction to Ruby
+***
+
+### Lecture 01 - Introduction to Ruby (Ivan)
 * [[Lecture 01]]
 * [[Ruby Code Style]]
 
@@ -18,12 +20,12 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ***
 
-### Lecture 02 - Advanced Ruby
+### Lecture 02 - Advanced Ruby (Marek)
 * [[Lecture 02]]
 
 ***
 
-### Lecture 03 - Git & Github
+### Lecture 03a - Git & Github
 * [Pro Git](http://progit.org/)
 * [Pro Git (in Czech)](http://knihy.nic.cz/files/nic/edice/scott_chacon_pro_git.pdf)
 * [Git In The Trenches](http://cbx33.github.com/gitt/intro.html)
@@ -31,7 +33,14 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ***
 
-### Lecture 04 - Introduction to Ruby On Rails
+### Lecture 03b - Development tools
+* [RubyMine](http://www.jetbrains.com/ruby/)
+* [Vim](http://www.vim.org/)
+* [TextMate](http://macromates.com/)
+
+***
+
+### Lecture 04 - Introduction to Ruby On Rails 
 * [[Lecture 04]]
 
 #### Additional materials
@@ -62,17 +71,12 @@ See lecture 04.
 
 ***
 
-### Lecture 07 - Sinatra
+### Lecture 07 - Sinatra (mfojtik)
 
 ***
 
-### Lecture 08 - Deployment, devops
+### Lecture 08 - Deployment, devops (mmahut)
 * [Karmi's lecture](https://github.com/karmi/rails-deployment-setups-sprinkle)
-
-***
-
-### Lecture 09 - EventMachine
-* [Presentation](http://presentations.marekjelen.cz/em.html)
 
 ***
 
@@ -82,12 +86,8 @@ See lecture 04.
 
 ***
 
-### Lecture 11 - Ruby in wild
-* [Presentation](http://presentations.marekjelen.cz/usage.html)
+### Lecture 09 - NoSQL
 
 ***
 
-### Lecture 12 - Development tools
-* [RubyMine](http://www.jetbrains.com/ruby/)
-* [Vim](http://www.vim.org/)
-* [TextMate](http://macromates.com/)
+### Lecture 11 - Scripting
