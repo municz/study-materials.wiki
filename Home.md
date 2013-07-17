@@ -90,4 +90,4 @@ See lecture 04.
 
 ***
 
-### Lecture 11 - Scripting
+### Lecture 11 - SQL
