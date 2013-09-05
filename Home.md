@@ -25,7 +25,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ***
 
-### Lecture 03a - Git & Github
+### Lecture 03a - Git & Github (tom)
 * [Pro Git](http://progit.org/)
 * [Pro Git (in Czech)](http://knihy.nic.cz/files/nic/edice/scott_chacon_pro_git.pdf)
 * [Git In The Trenches](http://cbx33.github.com/gitt/intro.html)
@@ -33,14 +33,15 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ***
 
-### Lecture 03b - Development tools
+### Lecture 03b - Development tools (tom, honza)
 * [RubyMine](http://www.jetbrains.com/ruby/)
 * [Vim](http://www.vim.org/)
 * [TextMate](http://macromates.com/)
+* [pry](http://pryrepl.org/)
 
 ***
 
-### Lecture 04 - Introduction to Ruby On Rails 
+### Lecture 04 - Introduction to Ruby On Rails (mrazicz)
 * [[Lecture 04]]
 
 #### Additional materials
@@ -53,7 +54,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ***
 
-### Lecture 05 - Testing
+### Lecture 05 - Testing (Ivan)
 * [[Lecture 05]]
 
 #### Additional materials
@@ -66,7 +67,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ***
 
-### Lecture 06 - Ruby on Rails II
+### Lecture 06 - Ruby on Rails II (mrazicz)
 See lecture 04.
 
 ***
@@ -86,8 +87,8 @@ See lecture 04.
 
 ***
 
-### Lecture 09 - NoSQL
+### Lecture 09 - NoSQL (ondra)
 
 ***
 
-### Lecture 11 - SQL
+### Lecture 11 - SQL (tom)
