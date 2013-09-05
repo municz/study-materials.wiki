@@ -5,12 +5,12 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ## Lecture materials
 
-### Lecture 00 - Motivation (Ivan&Marek)
+### Lecture 00 - Motivation (ivan&marek)
 * [[Lecture 00]]
 
 ***
 
-### Lecture 01 - Introduction to Ruby (Ivan)
+### Lecture 01 - Introduction to Ruby (ivan)
 * [[Lecture 01]]
 * [[Ruby Code Style]]
 
@@ -20,7 +20,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ***
 
-### Lecture 02 - Advanced Ruby (Marek)
+### Lecture 02 - Advanced Ruby (marek)
 * [[Lecture 02]]
 
 ***
@@ -81,7 +81,7 @@ See lecture 04.
 
 ***
 
-### Lecture 10 - JRuby
+### Lecture 10 - JRuby (marek)
 * [JRuby.org](http://jruby.org)
 * [Headius' lecture](https://github.com/downloads/municz/study-materials/Masaryk%20University%202011%20-%20JRuby.pdf)
 
