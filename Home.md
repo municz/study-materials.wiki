@@ -81,13 +81,13 @@ See lecture 04.
 
 ***
 
-### Lecture 10 - JRuby (marek)
-* [JRuby.org](http://jruby.org)
-* [Headius' lecture](https://github.com/downloads/municz/study-materials/Masaryk%20University%202011%20-%20JRuby.pdf)
+### Lecture 09 - NoSQL (ondra)
 
 ***
 
-### Lecture 09 - NoSQL (ondra)
+### Lecture 10 - JRuby (marek)
+* [JRuby.org](http://jruby.org)
+* [Headius' lecture](https://github.com/downloads/municz/study-materials/Masaryk%20University%202011%20-%20JRuby.pdf)
 
 ***
 
