@@ -47,6 +47,8 @@ Most important commands
  * h,l - left, right
  * j,k - down, up
  * w - jump to next word
+ * gg - jump to the begining of the file
+ * G - jump to the end of the file
 * editing
  * d[movement command] - delete
  * dd - delete line
