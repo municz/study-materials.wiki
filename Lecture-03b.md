@@ -27,10 +27,8 @@ For Mac hipters.
  + pretty fast
  + keep your hands on keyboard
  + work directly on server
-
 * cons:
  + learning curve
-
 * features
  + code completion
 
