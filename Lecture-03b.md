@@ -9,28 +9,28 @@ Quick review from easy to most geek one ...
 For Mac hipters.
 
 ### RubyMine
-* awesome IDE
-* about 90 € for comercial license
-* free for running opensource projects
+* Awesome IDE
+* About 90 € for comercial license
+* Free for running opensource projects
 
 ![RubyMine](http://www.jetbrains.com/ruby/img/screenshotTour/screenshotTour_3.png)
 
 ### Sublime Text 2, 3, ...
-* great compromise
-* many awesome keyboard shortcuts (Ctrl + P)
+* Great compromise
+* Many awesome keyboard shortcuts (Ctrl + P)
 
 ![Sublime Text 2](http://www.rubybacon.com/wp-content/uploads/2012/10/SublimeText2Rails.png)
 
 ### Vim
-* pros:
- + pretty geek
- + pretty fast
- + keep your hands on keyboard
- + work directly on server
-* cons:
- + learning curve
-* features
- + code completion
+* Pros
+ + Pretty geek
+ + Pretty fast
+ + Keep your hands on keyboard
+ + Work directly on server
+* Cons
+ + Learning curve
+* Features
+ + Code completion
 
 ![VIM](http://www.rubybacon.com/wp-content/uploads/2012/10/Vim.png)
 
@@ -43,13 +43,13 @@ Vim has 3 modes:
 
 Most important commands
 * :q! - Get me out of here!
-* movement
+* Movement
  * h,l - left, right
  * j,k - down, up
  * w - jump to next word
  * gg - jump to the begining of the file
  * G - jump to the end of the file
-* editing
+* Editing
  * d[movement command] - delete
  * dd - delete line
  * D - delete from cursor to end of line
