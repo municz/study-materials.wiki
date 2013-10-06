@@ -1,0 +1,1 @@
+Takovej vim, panove, to je vec :)
