@@ -60,6 +60,7 @@ Most important commands
 
 Must have features:
 * [Janus](https://github.com/carlhuda/janus)
+* [Vim Ouliner](https://github.com/vimoutliner/vimoutliner)
 * [Vim Adventures](http://vim-adventures.com/) 
 
 ## Debug
