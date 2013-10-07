@@ -115,6 +115,7 @@ pp a
 Let's move to pry.
 
 ### pry
+Interactive ruby console.
 
 ```ruby
 require 'pry'
