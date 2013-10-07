@@ -64,6 +64,7 @@ Most important commands
 Must have features:
 * [Janus](https://github.com/carlhuda/janus)
 * [Vim Ouliner](https://github.com/vimoutliner/vimoutliner)
+* [Vrome](https://chrome.google.com/webstore/detail/vrome/godjoomfiimiddapohpmfklhgmbfffjj) - vim-like extension for chrome
 
 ## Debug
 
