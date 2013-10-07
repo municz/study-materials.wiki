@@ -1,5 +1,7 @@
 # Tools
 
+Keep your hands on keyboard!
+
 ## Code editing
 Everything is far better than notepad ...
 
