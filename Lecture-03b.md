@@ -92,6 +92,7 @@ Must have features:
 * [Vrome](https://chrome.google.com/webstore/detail/vrome/godjoomfiimiddapohpmfklhgmbfffjj) - vim-like extension for chrome
 * [Someone asked about realtime VIM game](http://vimgolf.com/)
 * [VIM Sandbox](http://openvim.com/sandbox.html) - try Vim in web browser (with a lot of helpful information)
+* [Google docs](http://makingtechnologyeasier.blogspot.cz/2013/06/edit-google-docs-using-vim-with-googlcl.html) - for supergeeks, edit Google docs with Vim
 
 ## Tmux
 Tabs in linux console.
