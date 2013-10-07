@@ -123,3 +123,8 @@ a = 'hello'
 binding.pry
 puts a
 ```
+
+## For the seminar:
+* Till thursday
+* Have Vim with Janus installed
+* If you have any problem with installation process, or any other question, please contact me mayer@weps.cz
