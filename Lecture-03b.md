@@ -61,15 +61,15 @@ Most important commands
 Must have features:
 * [Janus](https://github.com/carlhuda/janus)
 * [Vim Ouliner](https://github.com/vimoutliner/vimoutliner)
-* [Vim Adventures](http://vim-adventures.com/) 
 
 ## Debug
+
+### pretty print
 
 ### irb
 Let's move to pry.
 
 ### pry
-
 
 ```ruby
 require 'pry'
@@ -78,6 +78,3 @@ a = 'hello'
 binding.pry
 puts a
 ```
-
-### rdebug
-Breakpoints
