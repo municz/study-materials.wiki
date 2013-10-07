@@ -1,6 +1,7 @@
 # Tools
 
 Keep your hands on keyboard!
+Touching story ...
 
 ## Code editing
 Everything is far better than notepad ...
