@@ -58,7 +58,8 @@ Most important commands
  * c[movement command] - delete and start editing
  * C - delete from cursor to end of line and start editing
  * r - change one character
- 
+* Files
+ * Ctrl + P
 
 Must have features:
 * [Janus](https://github.com/carlhuda/janus)
