@@ -10,7 +10,7 @@ Everything is far better than notepad ...
 Quick review from easy to most geek one ...
 
 ### TextMate
-For Mac hipters.
+For Mac hipsters.
 
 ### RubyMine
 * Awesome IDE
