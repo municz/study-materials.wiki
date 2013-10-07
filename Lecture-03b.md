@@ -72,6 +72,16 @@ Must have features:
 * [Vim Ouliner](https://github.com/vimoutliner/vimoutliner)
 * [Vrome](https://chrome.google.com/webstore/detail/vrome/godjoomfiimiddapohpmfklhgmbfffjj) - vim-like extension for chrome
 
+
+## Tmux
+Tabs in linux console.
+* [English tutorial](http://www.debuntu.org/how-to-tmux-a-terminal-multiplexer/)
+* [Czech tutorial](http://www.root.cz/clanky/okna-v-terminalu-pomoci-tmux/)
+
+Why?
+* Everything is save if you loose connection.
+* You can have only one ssh/putty window opened.
+
 ## Debug
 
 ### pretty print
