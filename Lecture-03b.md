@@ -63,6 +63,7 @@ Most important commands
  * c[movement command] - delete and start editing
  * C - delete from cursor to end of line and start editing
  * r - change one character
+ * o/O - new line after/before this line
 * Files
  * Ctrl + P
 
@@ -74,6 +75,12 @@ Must have features:
 ## Debug
 
 ### pretty print
+```ruby
+require 'pp'
+
+a = {:ahoj => 1, :neco => 2}
+pp a
+```
 
 ### irb
 Let's move to pry.
