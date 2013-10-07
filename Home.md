@@ -26,10 +26,13 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 ***
 
 ### Lecture 03a - Git & Github (tom)
-* [Pro Git](http://progit.org/)
-* [Pro Git (in Czech)](http://knihy.nic.cz/files/nic/edice/scott_chacon_pro_git.pdf)
-* [Git In The Trenches](http://cbx33.github.com/gitt/intro.html)
-* [How to work with GitHub and Git](http://help.github.com/)
+[Lecture 03a - About Git](https://github.com/municz/study-materials/wiki/Lecture-03---About-git)
+
+* cheat sheet: http://www.git-tower.com/blog/git-cheat-sheet-detail/
+* documentation: http://git-scm.com/doc 
+* basics: http://gitref.org/basic/ 
+* mergetool: http://meldmerge.org/ 
+* commits history: https://wiki.gnome.org/Gitg
 
 ***
 
