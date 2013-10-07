@@ -43,6 +43,8 @@ For Mac hipsters.
 
 #### Fast tutorial
 
+Start 
+
 Vim has 3 modes:
 * Command mode (Esc)
 * Input mode (i)
@@ -50,6 +52,8 @@ Vim has 3 modes:
 
 Most important commands
 * :q! - Get me out of here!
+* :w - Save changes!
+* ZZ - Save changes and get me out of here!
 * Movement
  * h,l - left, right
  * j,k - down, up
@@ -65,7 +69,12 @@ Most important commands
  * r - change one character
  * o/O - new line after/before this line
 * Files
- * Ctrl + P
+ * Ctrl + P - open file
+Copy + Paste
+ * Start Visual mode (v)
+ * Select desired text using movement keys 
+ * Use 'd' to delete text, or 'y' to copy (yank) text
+ * Use p/P to insert yanked text after/before cursor
 
 Must have features:
 * [Janus](https://github.com/carlhuda/janus)
