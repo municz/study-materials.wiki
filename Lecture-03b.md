@@ -60,6 +60,8 @@ Most important commands
  * w - jump to next word
  * gg - jump to the begining of the file
  * G - jump to the end of the file
+ * ^ - jump to the begening of the line
+ * $ - jump to the end of the line
 * Editing
  * d[movement command] - delete
  * dd - delete line
