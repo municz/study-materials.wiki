@@ -70,6 +70,10 @@ Most important commands
  * o/O - new line after/before this line
 * Files
  * Ctrl + P - open file
+Find
+ * Use '/' and start typing text
+ * Use Enter to jump to found text
+ * Use n/N to switch to next/previous text
 Copy + Paste
  * Start Visual mode (v)
  * Select desired text using movement keys 
