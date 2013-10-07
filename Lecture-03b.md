@@ -91,6 +91,7 @@ Must have features:
 * [Vim Ouliner](https://github.com/vimoutliner/vimoutliner)
 * [Vrome](https://chrome.google.com/webstore/detail/vrome/godjoomfiimiddapohpmfklhgmbfffjj) - vim-like extension for chrome
 * [Someone asked about realtime VIM game](http://vimgolf.com/)
+* [VIM Sandbox](http://openvim.com/sandbox.html) - try Vim in web browser (with a lot of helpful informations)
 
 ## Tmux
 Tabs in linux console.
