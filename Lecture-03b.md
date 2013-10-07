@@ -90,7 +90,7 @@ Must have features:
 * [Janus](https://github.com/carlhuda/janus)
 * [Vim Ouliner](https://github.com/vimoutliner/vimoutliner)
 * [Vrome](https://chrome.google.com/webstore/detail/vrome/godjoomfiimiddapohpmfklhgmbfffjj) - vim-like extension for chrome
-
+* [Someone asked about realtime VIM game](http://vimgolf.com/)
 
 ## Tmux
 Tabs in linux console.
