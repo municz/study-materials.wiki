@@ -103,6 +103,13 @@ Why?
 * Everything is save if you loose connection.
 * You can have only one ssh/putty window opened.
 
+## Shell
+### Zsh
+Awesome and pretty configurable shell. If you hate configs try [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh). Or I can provide you my .zshrc config file.
+
+### Fish
+Great and easy shell. No need to configure anything! [Just try it!](http://fishshell.com/)
+
 ## Debug
 
 ### pretty print
