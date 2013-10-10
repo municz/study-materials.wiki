@@ -103,6 +103,10 @@ Why?
 * Everything is save if you loose connection.
 * You can have only one ssh/putty window opened.
 
+## SSH
+* Use SSH Keys - they are awesome! (especially for github)
+
+
 ## Shell
 ### Zsh
 Awesome and pretty configurable shell. If you hate configs try [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh). Or I can provide you my .zshrc config file.
