@@ -88,6 +88,7 @@ Most important commands
 
 Must have features:
 * [Janus](https://github.com/carlhuda/janus)
+* [Vim Adventures](http://vim-adventures.com) - perfect game for friday evenings
 * [Vim Ouliner](https://github.com/vimoutliner/vimoutliner)
 * [Vrome](https://chrome.google.com/webstore/detail/vrome/godjoomfiimiddapohpmfklhgmbfffjj) - vim-like extension for chrome
 * [Someone asked about realtime VIM game](http://vimgolf.com/)
