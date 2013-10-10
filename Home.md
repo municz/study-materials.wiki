@@ -37,6 +37,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 ***
 
 ### Lecture 03b - Development tools (tom, honza)
+* [[Lecture 03b]]
 * [RubyMine](http://www.jetbrains.com/ruby/)
 * [Vim](http://www.vim.org/)
 * [TextMate](http://macromates.com/)
