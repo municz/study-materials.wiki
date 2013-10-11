@@ -72,7 +72,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 ***
 
 ### Lecture 06 - Ruby on Rails II (mrazicz)
-See lecture 04.
+See lecture 05.
 
 ***
 
