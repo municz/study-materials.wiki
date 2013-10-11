@@ -45,21 +45,8 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ***
 
-### Lecture 04 - Introduction to Ruby On Rails (mrazicz)
+### Lecture 04 - Testing (Ivan)
 * [[Lecture 04]]
-
-#### Additional materials
-* [Ruby on Rails Guides](http://guides.rubyonrails.org)
-* [Ruby on Rails Tutorial - Learn Rails by Example](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book)
-* [Developing Rails applications in Rails (free video lectures from Stanford)](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=WebApplications)
-* [Railscasts](http://railscasts.com)
-* [Rails on Rails API documentation](http://api.rubyonrails.org/)
-* [Rails 3 Cheat Sheets](http://blog.envylabs.com/Rails_3_Cheat_Sheets.pdf)
-
-***
-
-### Lecture 05 - Testing (Ivan)
-* [[Lecture 05]]
 
 #### Additional materials
 * [RSpec documentation](https://www.relishapp.com/rspec)
@@ -68,6 +55,19 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * [Capybara documentation](https://github.com/jnicklas/capybara/blob/master/README.rdoc)
 * [Presentation explaining RSpec and BDD](https://speakerd.s3.amazonaws.com/presentations/4ea53206ca1be0005100b848/LRUG_RSpec_talk.pdf)
 * [Specification from business point of view](http://specificationbyexample.com/)
+
+***
+
+### Lecture 05 - Introduction to Ruby On Rails (mrazicz)
+* [[Lecture 05]]
+
+#### Additional materials
+* [Ruby on Rails Guides](http://guides.rubyonrails.org)
+* [Ruby on Rails Tutorial - Learn Rails by Example](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book)
+* [Developing Rails applications in Rails (free video lectures from Stanford)](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=WebApplications)
+* [Railscasts](http://railscasts.com)
+* [Rails on Rails API documentation](http://api.rubyonrails.org/)
+* [Rails 3 Cheat Sheets](http://blog.envylabs.com/Rails_3_Cheat_Sheets.pdf)
 
 ***
 
