@@ -60,6 +60,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ### Lecture 05 - Introduction to Ruby On Rails (mrazicz)
 * [[Lecture 05]]
+* slides (cz) https://github.com/municz/lecture05-slides
 
 #### Additional materials
 * [Ruby on Rails Guides](http://guides.rubyonrails.org)
