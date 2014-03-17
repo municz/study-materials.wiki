@@ -58,6 +58,17 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ***
 
+### Lecture 05 - Common web knowledge (tom, rene, honza)
+* SQL 
+* API, REST
+* rake
+* YAML, JSON, XML (a proc ho nemame radi)
+* HTML, CSS, SASS, SCSS, SLIM
+* PHP, Nette (a proc ho nemame radi)
+* Javascript, jQuery, CoffeScript
+
+***
+
 ### Lecture 05 - Introduction to Ruby On Rails (mrazicz)
 * [[Lecture 05]]
 * [slides](https://github.com/municz/lecture05-slides) (cz)
@@ -94,6 +105,3 @@ See lecture 05.
 * [JRuby.org](http://jruby.org)
 * [Headius' lecture](https://github.com/downloads/municz/study-materials/Masaryk%20University%202011%20-%20JRuby.pdf)
 
-***
-
-### Lecture 11 - SQL (tom)
