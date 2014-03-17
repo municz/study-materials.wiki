@@ -20,7 +20,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ***
 
-### Lecture 02 - Advanced Ruby (marek)
+### Lecture 02 - Advanced Ruby (Rene)
 * [[Lecture 02]]
 
 ***
@@ -70,14 +70,14 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * [Rails on Rails API documentation](http://api.rubyonrails.org/)
 * [Rails 3 Cheat Sheets](http://blog.envylabs.com/Rails_3_Cheat_Sheets.pdf)
 
-***
+***marek
 
 ### Lecture 06 - Ruby on Rails II (mrazicz)
 See lecture 05.
 
 ***
 
-### Lecture 07 - Sinatra (mfojtik)
+### Lecture 07 - Sinatra (tom)
 
 ***
 
@@ -86,7 +86,7 @@ See lecture 05.
 
 ***
 
-### Lecture 09 - NoSQL (ondra)
+### Lecture 09 - NoSQL (tom)
 
 ***
 
