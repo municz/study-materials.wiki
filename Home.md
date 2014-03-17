@@ -5,7 +5,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ## Lecture materials
 
-### Lecture 00 - Motivation (ivan&marek)
+### Lecture 00 - Motivation (ivan&honza)
 * [[Lecture 00]]
 
 ***
@@ -20,7 +20,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ***
 
-### Lecture 02 - Advanced Ruby (Rene)
+### Lecture 02 - Advanced Ruby (rene)
 * [[Lecture 02]]
 
 ***
@@ -70,7 +70,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * [Rails on Rails API documentation](http://api.rubyonrails.org/)
 * [Rails 3 Cheat Sheets](http://blog.envylabs.com/Rails_3_Cheat_Sheets.pdf)
 
-***marek
+***
 
 ### Lecture 06 - Ruby on Rails II (mrazicz)
 See lecture 05.
@@ -81,7 +81,7 @@ See lecture 05.
 
 ***
 
-### Lecture 08 - Deployment, devops (mmahut)
+### Lecture 08 - Deployment, devops (rene)
 * [Karmi's lecture](https://github.com/karmi/rails-deployment-setups-sprinkle)
 
 ***
@@ -90,7 +90,7 @@ See lecture 05.
 
 ***
 
-### Lecture 10 - JRuby (marek)
+### Lecture 10 - JRuby, Rubinius, GIL, ... (?)
 * [JRuby.org](http://jruby.org)
 * [Headius' lecture](https://github.com/downloads/municz/study-materials/Masaryk%20University%202011%20-%20JRuby.pdf)
 
