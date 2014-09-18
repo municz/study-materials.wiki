@@ -1,7 +1,7 @@
 # Postup instalace
 
 * nasintalujte si openssl
-* * ubuntu: sudo apt-get install openssl
+  * ubuntu: sudo apt-get install openssl
 * * OS X: brew install openssl
 * * windows: google it! :)
 * nejdrive git
