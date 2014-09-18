@@ -1,5 +1,7 @@
 This wiki page should serve as the main source of information for Ruby at FI MUNI.
 
+[[Environment preparation (cs)]]
+
 ## Study materials
 * [[Literature]]
 
