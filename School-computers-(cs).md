@@ -21,4 +21,5 @@ Při instalaci gemů dostanete do počítače i spustitelné soubory (napříkla
 
 `PATH="$(ruby1.9.3 -rubygems -e 'puts Gem.user_dir')/bin:$PATH"`
 
+Aby se vám nově upravený .bashrc načetl, otevřete nový terminál.
 
