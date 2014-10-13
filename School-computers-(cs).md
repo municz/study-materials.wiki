@@ -1,10 +1,17 @@
-Na školních počítačích je nainstalovaných vív verzí ruby. Používejte tu nejnovější. Verze se liší podle názvu spustitelných souborů:
+Na školních počítačích je nainstalovaných víc verzí Ruby. Používejte tu nejnovější. Verze se liší podle názvu spustitelných souborů:
 
 `ruby, ruby1.9.1, ruby1.9.3`
 
 `gem, gem1.9.1, gem1.9.3`
 
-V .bashrc si můžete nastavit aliasy.
+`...`
+
+V .bashrc si můžete nastavit aliasy, abyste vždy spouštěli nejnovější Ruby:
+
+`alias ruby='ruby1.9.3'`
+
+`alias gem='gem1.9.3'`
+
 
 Ve výchozím nastavení se nové gemy instalují do globálního adresáře, kam ale nemáte přístup. Instalovat nové gemy můžete pouze do svého uživatelského adresáře:
 
