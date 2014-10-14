@@ -63,14 +63,21 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ***
 
-### Lecture 05 - Common web knowledge (tom, rene, honza)
-* SQL 
-* API, REST
-* rake
-* YAML, JSON, XML (a proc ho nemame radi)
+### Lecture 05 - Common web knowledge
+* SQL, CRUD
+* API (viz twitter api), REST
+* vim, janus, ssh, zsh, oh-my-zsh, fish, oh-my-fish, screen, tmux
+* irb, pry
+* rvm, rbenv
+* Nepouzivejte mys
+* Gemy, Bundler, Rake
+* Curl, Openuri
+* YAML, JSON, XML (a proc ho nemame radi), XPATH (nokogiri)
+* Regularni vyrazy, Rubular
 * HTML, CSS, SASS, SCSS, SLIM
+* Bootstrap
 * PHP, Nette (a proc ho nemame radi)
-* Javascript, jQuery, CoffeScript
+* Javascript, AJAX, jQuery, CoffeScript
 
 ***
 
