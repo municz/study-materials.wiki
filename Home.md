@@ -73,6 +73,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * Gemy, Bundler, Rake
 * Curl, Openuri
 * YAML, JSON, XML (a proc ho nemame radi), XPATH (nokogiri)
+* nginx, passenger, puma, apache2
 * Regularni vyrazy, Rubular
 * HTML, CSS, SASS, SCSS, SLIM
 * Bootstrap
