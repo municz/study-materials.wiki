@@ -68,7 +68,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * API (viz twitter api), REST
 * vim, janus, ssh, zsh, oh-my-zsh, fish, oh-my-fish, screen, tmux
 * irb, pry
-* * binding.pry
++ binding.pry
 * rvm, rbenv
 * Nepouzivejte mys
 * Gemy, Bundler, Rake
