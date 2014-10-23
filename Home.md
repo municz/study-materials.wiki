@@ -83,7 +83,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * HTML, CSS, SASS, SCSS, SLIM
 * Bootstrap
 * PHP, Nette (a proc ho nemame radi)
-* Javascript, AJAX, jQuery, CoffeScript
+* Javascript, ECMAScript AJAX, jQuery, CoffeScript
 
 ***
 
