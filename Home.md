@@ -70,6 +70,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * irb, pry
   + binding.pry
 * rvm, rbenv
+* GIL
 * Nepouzivejte mys
 * Gemy, Bundler, Rake
 * Curl, Curb, Openuri
