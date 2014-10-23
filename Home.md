@@ -73,7 +73,9 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * Nepouzivejte mys
 * Gemy, Bundler, Rake
 * Curl, Openuri
-* ssh, port tunneling
+* ssh
+ + port tunneling
+ + key login
 * Tor
 * YAML, JSON, XML (a proc ho nemame radi), XPATH (nokogiri)
 * nginx, passenger, puma, rainbows, apache2
