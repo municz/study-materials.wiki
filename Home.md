@@ -72,7 +72,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * rvm, rbenv
 * Nepouzivejte mys
 * Gemy, Bundler, Rake
-* Curl, Openuri
+* Curl, Curb, Openuri
 * ssh
  + port tunneling
  + key login
