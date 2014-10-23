@@ -80,7 +80,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * YAML, JSON, XML (a proc ho nemame radi), XPATH (nokogiri)
 * nginx, passenger, puma, rainbows, apache2
 * Regularni vyrazy, Rubular
-* HTML, CSS, SASS, SCSS, SLIM
+* HTML, CSS, SASS, SCSS, ERB, HAML, SLIM
 * Bootstrap
 * PHP, Nette (a proc ho nemame radi)
 * Javascript, ECMAScript AJAX, jQuery, CoffeScript
