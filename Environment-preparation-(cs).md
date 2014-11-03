@@ -18,6 +18,8 @@
 * gem install pry
 * nainstalujeme railsy
   * gem install rails (kdyz se to nepodari, zeptame se google)
+  * tu a tam railsy potrebuji vyuzit javascript runtime, pro to si pro jistotu nainstalujte nodejs.org
+  * apt-get install nodejs nebo podobne podle vasi distribuce
 * zkusime si pry
   * v terminalu: pry
 vyzkousejte si nejake zakladni operace v ruby. Zkuste si napriklad vypsat nejaky silene dlouhy hash, nebo si vy
