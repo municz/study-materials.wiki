@@ -67,6 +67,8 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * SQL, CRUD
 * API (viz twitter api), REST
 * vim, janus, ssh, zsh, oh-my-zsh, fish, oh-my-fish, screen, tmux
+  + https://github.com/carlhuda/janus
+  + http://vim-adventures.com/
 * irb, pry
   + binding.pry
 * rvm, rbenv
