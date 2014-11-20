@@ -109,20 +109,21 @@ See lecture 05.
 
 ***
 
-### Lecture 07 - Sinatra (tom)
+### Lecture 07 - Sinatra
 
 ***
 
-### Lecture 08 - Deployment, devops (rene)
+### Lecture 08 - Deployment, devops
 * [Karmi's lecture](https://github.com/karmi/rails-deployment-setups-sprinkle)
 
 ***
 
-### Lecture 09 - NoSQL (tom)
+### Lecture 09 - NoSQL
+https://docs.google.com/presentation/d/1iGTDTgiHR2vRwKZv5uGNYHJDMqEg3gNwouAvPFPu0jw/edit?usp=sharing
 
 ***
 
-### Lecture 10 - JRuby, Rubinius, GIL, ... (?)
+### Lecture 10 - JRuby, Rubinius, GIL, ... 
 * [JRuby.org](http://jruby.org)
 * [Headius' lecture](https://github.com/downloads/municz/study-materials/Masaryk%20University%202011%20-%20JRuby.pdf)
 
