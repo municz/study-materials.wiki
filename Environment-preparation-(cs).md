@@ -28,8 +28,11 @@ vyzkousejte si nejake zakladni operace v ruby. Zkuste si napriklad vypsat nejaky
   * cd NAZEV_PROJEKTU
   * bundle exec rails s - spusti server na localhost:3000, zkuste si to v prohlizeci, meli byste videt uvodni stranku railsu, pokud ne, je neco spatne :)
 
+# NoSQL
 
-# Elasticsearch
+## Elasticsearch
+
+Stahnout archiv z http://www.elasticsearch.org/
 
 Pro spusteni na skolnich pocitacich je potreba nastavit javu 1.7
 
