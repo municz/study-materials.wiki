@@ -28,3 +28,9 @@ vyzkousejte si nejake zakladni operace v ruby. Zkuste si napriklad vypsat nejaky
   * cd NAZEV_PROJEKTU
   * bundle exec rails s - spusti server na localhost:3000, zkuste si to v prohlizeci, meli byste videt uvodni stranku railsu, pokud ne, je neco spatne :)
 
+
+# Elasticsearch
+
+Pro spusteni na skolnich pocitacich je potreba nastavit javu 1.7
+module add jdk-1.7.0_67
+./bin/elasticsearch
