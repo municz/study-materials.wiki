@@ -45,3 +45,14 @@ Pro spusteni na skolnich pocitacich je potreba nastavit javu 1.7
 module add jdk-1.7.0_67
 ./bin/elasticsearch
 ```
+V browseru by vam pak mel jet elastic na `http://localhost:9200/`:
+
+
+Doporucuji doinstalovat plugin HEAD.
+
+```
+./bin/plugin --install mobz/elasticsearch-head
+```
+
+Pak si s nim muzete hrat na: `http://localhost:9200/_plugin/head/`
+
