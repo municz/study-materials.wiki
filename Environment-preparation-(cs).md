@@ -32,5 +32,7 @@ vyzkousejte si nejake zakladni operace v ruby. Zkuste si napriklad vypsat nejaky
 # Elasticsearch
 
 Pro spusteni na skolnich pocitacich je potreba nastavit javu 1.7
+
 module add jdk-1.7.0_67
+
 ./bin/elasticsearch
