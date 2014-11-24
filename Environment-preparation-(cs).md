@@ -51,6 +51,7 @@ V browseru by vam pak mel jet elastic na `http://localhost:9200/`:
 Doporucuji doinstalovat plugin HEAD.
 
 ```
+# pokud nevali, dejte znova module add jdk-1.7.0_67
 ./bin/plugin --install mobz/elasticsearch-head
 ```
 
