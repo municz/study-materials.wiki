@@ -1,5 +1,7 @@
 This wiki page should serve as the main source of information for Ruby at FI MUNI.
 
+[Motivation](http://qz.com/298635/these-programming-languages-will-earn-you-the-most-money/)
+
 [[Environment preparation (cs)]]
 
 [[School computers (cs)]]
