@@ -251,3 +251,7 @@ end
 * Use common sense.
 
 Original version available at [http://batsov.com/Programming/Ruby/2011/09/12/ruby-style-guide.html](http://batsov.com/Programming/Ruby/2011/09/12/ruby-style-guide.html)
+
+# Automated checks using Rubocop
+
+For automated checks you can use excellent gem call [rubocop](https://github.com/bbatsov/rubocop). Install it to your project through bundler, put a provided .rubocop.yml file into the same directory and run `rubocop`.
