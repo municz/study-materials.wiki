@@ -22,7 +22,8 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 #### Additional materials
 * [Interactive Ruby Console](http://tryruby.org/)
-* [Read Ruby 1.9](http://ruby.runpaint.org/)
+* [Programming Ruby](http://ruby-doc.com/docs/ProgrammingRuby/)
+* [Documentation](http://ruby-doc.org/core-2.0.0/)
 
 ***
 
