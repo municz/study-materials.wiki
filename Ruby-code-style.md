@@ -254,4 +254,4 @@ Original version available at [http://batsov.com/Programming/Ruby/2011/09/12/rub
 
 # Automated checks using Rubocop
 
-For automated checks you can use excellent gem call [rubocop](https://github.com/bbatsov/rubocop). Install it to your project through bundler, put a provided .rubocop.yml file into the same directory and run `rubocop`.
+For automated checks you can use excellent gem call [rubocop](https://github.com/bbatsov/rubocop). Install it to your project through bundler, put a provided [.rubocop.yml](https://raw.githubusercontent.com/municz/study-materials/master/.rubocop.yml) file into the same directory and run `rubocop`.
