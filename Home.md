@@ -78,16 +78,16 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * GIL
 * Nepouzivejte mys
 * Gemy, Bundler, Rake
-* Curl, Curb, Openuri
+* Curl, Curb, Open-uri, Open-uri-cached
 * ssh
  + port tunneling
  + key login
 * Tor
-* YAML, JSON, XML (a proc ho nemame radi), XPATH (nokogiri)
+* YAML, JSON, XML (a proc ho nemame radi), XPATH (nokogiri) / XPATH Helper
 * nginx, passenger, puma, rainbows, apache2
 * Regularni vyrazy, Rubular
 * HTML, CSS, SASS, SCSS, ERB, HAML, SLIM
-* Bootstrap
+* Bootstrap, http://getbootstrap.com/, http://materializecss.com/
 * PHP, Nette (a proc ho nemame radi)
 * Javascript, ECMAScript AJAX, jQuery, CoffeScript
 * NoSQL
