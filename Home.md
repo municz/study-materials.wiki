@@ -90,6 +90,8 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * Bootstrap
 * PHP, Nette (a proc ho nemame radi)
 * Javascript, ECMAScript AJAX, jQuery, CoffeScript
+* NoSQL
+* SSME
 
 ***
 
