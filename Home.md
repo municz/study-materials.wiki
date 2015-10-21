@@ -92,6 +92,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * Javascript, ECMAScript AJAX, jQuery, CoffeScript
 * NoSQL
 * SSME
+* Homework: vim-adventures.com
 
 ***
 
