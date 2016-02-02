@@ -134,13 +134,6 @@ end
 puts "Secure password" if p.size > 300 && p !~ /^[a-z]*$/
 ```
 
-* `and`, `or` - recommended for control flow (lower priority) and they have a bit different [idiomatic meaning](http://avdi.org/devblog/2010/08/02/using-and-and-or-in-ruby/) than `&&` and `|`.
-
-```ruby
-User.save and return 200
-User.save or raise "Exception"
-```
-
 ### Object-oriented programming
 
 #### Methods
@@ -233,35 +226,6 @@ class Phone
 end
 ```
 
-* inheritance
-
-```ruby
-class CellPhone < Phone
-  def smart?
-    @iq > 140
-  end
-end
-```
-
-#### Modules
-* definitions
-
-```ruby
-module PhoneBook
-end
-```
-
-* organization structure
-* mixins
-
-```ruby
-module Draggable
-  def drag(delta_x, delta_y)
-    @position_x += delta_x
-    @position_y += delta_y
-  end  
-end
-
 class Window
   include Draggable
 
@@ -329,7 +293,7 @@ message = <<-EOS
 ```ruby
 "12345".include? "234" # => true
 ```
-* `upcase`, `downcase`
+* `upcase`, `downcase`, `start_with?`, `end_with?`
 
 ```ruby
 "hello".upcase # => "HELLO"
@@ -379,42 +343,50 @@ def open(path)
 end
 
 open("message.txt") { |file| puts file.read }
-```
-
-* method argument
-
-```ruby
-def open(path, &block)
-  file = File.open(path)
-  block.call(file) if block
-  file.close
-end
-```
-
-* lambda
-
-```ruby
-lambda { |x| return x }.call("hello")
-# => "hello"
-
-# or
-
-->(x) { return x }.call("hello") # Ruby 1.9 syntax
-# => "hello"
-```
-
-* Proc
-
-```ruby
-Proc.new { |x| return x }.call("hello")
-# => Exception: unexpected return
-```
+````
 
 #### Collections
 * arrays
 
 ```ruby
-cities = ["Brno", "Praha"]
+cities = ["brno", "praha"]
+# same as
+cities = %w(brno praha)
+# add element to array
+cities << 'ostrava'
+# add more elements to array
+cities.push('olomouc', 'postoloprty')
+```
+
+** map
+```ruby
+# cities with upper cased first letter
+cities_with_upper = cities.map { |city| city.capitalize }
+# ['Brno, 'Praha', 'Ostrava', 'Olomouc', 'Postoloprty']
+```
+
+** inject
+```ruby
+def factorial(number)
+  return 0 if number == 0
+  (1..number).inject { |sum, n| sum * n }
+end
+
+factorial(4) # 14
+factorial(7) # 5_040
+```
+
+** delete_if
+```ruby
+[1, 2, 3, 4].delete_if { |num| num.odd? }
+[1, 2, 3, 4].delete_if { |num| num.even? }
+```
+
+** each_with_index
+```ruby
+positions = Hash.new # {}
+%w(tom mrazicz german).each_with_index { |name, index| positions[index] = name }
+# { 1 => 'tom', 2 => mrazicz', 3 => 'german' }
 ```
 
 * hashes
@@ -429,7 +401,7 @@ options = { lang: "CZ" }  # Ruby 1.9 syntax and default hash syntax in Rails fro
 
   (why symbols as keys?)
 
-* sets
+* sets (unique arrays)
 
 ```ruby
 require 'set'
@@ -439,6 +411,7 @@ Set.new([:a, :b, :a])
 
 #### Useful methods
 * `each`
+* `include?`
 * `map`
 * `find`, `find_all`
 * `sort`, `sort!`, `sort_by`
@@ -448,19 +421,3 @@ Set.new([:a, :b, :a])
 * `all?`, `any?`
 * `zip`
 
-### Unit tests
-* built-in framwork
-
-```ruby
-class TestVersionNumber < Test::Unit::TestCase
-  def setup
-    @version = VersionNumber("1.2.3")
-  end
-
-  def test_equality
-    assert_equal(VersionNumber.new("1.2.3"), @version)
-  end
-end
-```
-
-* many others - separate lecture about testing later
