@@ -310,18 +310,30 @@ Regexp.new("^hello$")
 * usage
 
 ```ruby
-"hello" =~ /^hello$/ # => true
-"Chuck Norris" =~ /([a-z]+) ([a-z]+)/i
+
+# the most easy way
+"Please call 123456"[/[0-9]+/]
+
+# captured
+"Please call 123456"[/([0-9]+)/, 1]
+"Please call some number"[/([0-9]+)/, 1] # nil
+
+# quick match
+"hello" =~ /^hello$/ ? 'yes' : 'no' # yes
+# use \A \z -> String endigns againts ^$ => start/end of line
+"hello" =~ /\Aahoj\z/ # nil
+
+# complicated captured
+"Chuck Norris".match(/([a-z]+) ([a-z]+)/i)
+Regexp.last_match(1) # Chuck
+Regexp.last_match(2) # Norris
 
 match = "Chuck Norris used Roundhouse Kick".match(/^(.*) used (.*)$/)
 
 puts "#{ match[2] } has killed again"
 puts "No surprise" if match[1] =~ /Chuck/
 
-"Please call 123456"[12..-1]
-"Please call 123456"[/[0-9]+/]
-"Please call 420123456 or 421888888"[/421([0-9]+)/,1]
-
+# use in strings for split / sub
 "<title>Ruby</title><p>lang</p>".split(/<\/?.*?>/)
 # => ["", "Ruby", "", "Lang"]
 
@@ -332,16 +344,6 @@ puts "No surprise" if match[1] =~ /Chuck/
 ### Collections & Blocks
 
 #### Blocks
-* "anonymous methods"
-* yield
-
-```ruby
-def open(path)
-  file = File.open(path)
-  yield file if block_given?
-  file.close
-end
-
 open("message.txt") { |file| puts file.read }
 ````
 
@@ -421,3 +423,28 @@ Set.new([:a, :b, :a])
 * `all?`, `any?`
 * `zip`
 
+## Příklad
+
+Mějme pole jmén: 
+```ruby
+[{:name=>"jindra", :age=>21},
+ {:name=>"petr", :age=>20},
+ {:name=>"pavel", :age=>2},
+ {:name=>"barbora", :age=>8},
+ {:name=>"pavel", :age=>1},
+ {:name=>"leontyna", :age=>21},
+ {:name=>"jenovefa", :age=>19},
+ {:name=>"mirek", :age=>15},
+ {:name=>"patrik", :age=>1}]
+```
+
+1/ Vytvořte z tohoto pole pouze pole jmen # ['jindra', 'petr' ....., 'patrik']
+
+2/
+Vytvořte hash obsahující skupiny jmen podle jejich délky. Odstraňte ale jména, které jsou kratší než 4 znaky, nebo které obsahují znak 'b'.
+Seznam jmén seřaďte on skupiny s nejdelšími jmény ke skupině s nejkratším.
+- tip: ||=
+
+```ruby
+{ 4 => ['petr'], 5 => ['pavel', 'mirek'] .... }
+```
