@@ -58,7 +58,7 @@ you.use! Anything if !you.like? Ruby
 
 #### Cycles
 
-* `while` / `until`
+* `while` / `until` / `loop`
 
 ```ruby
 while input = STDIN.gets.chomp and !input.empty?
@@ -71,11 +71,20 @@ puts "I was in #{ cities.pop }" until cities.empty?
 * `for`
   * strongly recommended to avoid - there are other ways
 
+```ruby
+args = [1, 2, 3, 4]
+loop do
+  break if args.empty?
+  value = args.shift
+end
+```
+
 * Enumerable methods - read further
 
 ```ruby
 cities.each { |city| puts "I was in #{ city }" }
 ```
+
 
 #### Switch
 * I. way
