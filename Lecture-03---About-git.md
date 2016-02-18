@@ -249,6 +249,7 @@ Commands to known
 * force push
 * cherry-pick (applications of commits among branches)
 * gitignore
+** Cool templates: https://github.com/github/gitignore
 
 
 
