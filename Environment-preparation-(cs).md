@@ -1,37 +1,52 @@
 # Postup instalace
+inspirován https://www.phusionpassenger.com/library/walkthroughs/deploy/ruby/aws/nginx/oss/install_language_runtime.html
 
-* nainstalujte si openssl
-  * ubuntu: `sudo apt-get install openssl`
-  * OS X: `brew install openssl`
-  * windows: google it! :)
-* nejdrive git
-  * Ubuntu a derivaty: `sudo apt-get install git`
-  * os x: `brew install git`
-  * windows: google it! :)
-* pak rbenv (volitelne, muzete vyuzivat systemove ruby, vyzadujeme ale verzi >= 1.9.3)
-  * pokud instalujete systemovy balik (apt-get install rbenv) musite si rucne pridat inicializaci rbenvu do sveho rc (~/.bashrc nebo ~/.zshrc) souboru `eval "$(rbenv init -)"`, pripadne stejny prikaz spustit v bezicim shellu
-  * doinstalujte si i balicky ruby-build, autoconf, bison, build-essential
-  * prikaz `ruby-build --definitions` vam vypise dostupne verze, neinstalujte nic s koncici -dev nebo -rcX. Pokud byste chteli novejsi verze ruby nez jsou ve vypisu, vygooglete si jak aktualizovat seznam v ruby-build
-  * pak staci `rbenv install VERZE`
-  * `rbenv global VERZE`
-* nainstalujeme bundler - balickovaci system (pri pouzivani systemoveho ruby potrebujete prava roota, pokud pouzivate ruby z rbenv-u, muzete instalovat i bez sudo
-  * `gem install bundler`
-* nainstalujeme pry - takove lepsi irb
-  * `gem install pry`
-* nainstalujeme railsy
-  * `gem install rails` (kdyz se to nepodari, zeptame se google)
-  * tu a tam railsy potrebuji vyuzit javascript runtime, pro to si pro jistotu nainstalujte nodejs.org
-  * `apt-get install nodejs` nebo podobne podle vasi distribuce
-* zkusime si pry
-  * pokud pouzivate ruby z rbenv, po instalaci pry nezapomente na `rbenv rehash` jinak se prikaz `pry` nenajde
-  * v terminalu: `pry`
-vyzkousejte si nejake zakladni operace v ruby, napr. 
-    * `1+1`
-    * `'ruby is awesome'.upcase`
-    * `(1..10).to_a`
-    * z terminalu vyskocite pomoci CTRL+D (pokud na radku nic neni) nebo prikazem exit
-* zkusime vytvorit novou railsi appku
-  * pokud pouzivate ruby z rbenv, pred spustenim rails nezapomente na `rbenv rehash` jinak se prikaz `rails` nenajde
-  * `rails new nazev_projektu`
-  * `cd nazev_projekty`
-  * `bundle exec rails s` - spusti server na localhost:3000, zkuste si to v prohlizeci, meli byste videt uvodni stranku railsu, pokud ne, je neco spatne :)
+* nainstalujte si potřebné systémové balíky
+  * **linux (Fedora, Ubuntu)**:
+  ```bash
+  if [ -e /etc/redhat-release ]; then
+     sudo yum install -y curl git gpg gcc gcc-c++ make nodejs npm openssl
+  else
+    sudo apt-get update
+    sudo apt-get install -y curl git gnupg build-essential nodejs openssl
+    sudo ln -sf /usr/bin/nodejs /usr/local/bin/node
+  fi
+  ```
+  * **(Mac OS X)**:
+  ```bash
+  brew install openssl
+  brew install git
+  ```
+* nainstalujeme rvm (https://rvm.io) - pro možnost přepínání mezi verzemi Ruby
+
+  ```bash
+  sudo gpg2 --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+  gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+  curl -sSL https://get.rvm.io | sudo bash -s stable
+  sudo usermod -a -G rvm `whoami`
+  if sudo grep -q secure_path /etc/sudoers; then sudo sh -c "echo export rvmsudo_secure_path=1 >> /etc/profile.d/rvm_secure_path.sh" && echo Environment variable installed; fi
+
+  ```
+  * **po instalaci je potřeba odhlásit se a znovu přihlásit do vašeho systémového účtu**
+* po opětovném přihlášení nainstalujeme Ruby
+
+  ```bash
+  rvm install ruby
+  rvm --default use ruby
+  # pro přeskočení generování lokální dokumentace
+  echo "gem: --no-document" > ~/.gemrc
+  ```
+* nainstalujeme užitečné balíky (gemy)
+
+  ```bash
+  gem install bundler pry rails
+  # pry můžeme vyzkoušet pomocí příkazu `pry`, a pak psát nejaké Ruby,  ukončíme pomocí CTRL+D
+  ```
+* zkusime vytvorit novou Rails aplikaci
+
+  ```bash
+  rails new hello_rails
+  cd hello_rails
+  bundle exec rails s
+  # spusti server na localhost:3000, zkuste si to v prohlizeci, meli byste videt uvodni stranku railsu, pokud ne, je neco spatne :)
+  ```
