@@ -88,7 +88,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * nginx, passenger, puma, rainbows, apache2
 * Regularni vyrazy, Rubular
 * HTML, CSS, SASS, SCSS, ERB, HAML, SLIM
-* Bootstrap, http://getbootstrap.com/, http://materializecss.com/
+* Bootstrap, http://getbootstrap.com/, http://materializecss.com/, http://www.patternfly.org/
 * PHP, Nette (a proc ho nemame radi)
 * Javascript, ECMAScript AJAX, jQuery, CoffeScript
 * NoSQL
