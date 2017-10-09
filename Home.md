@@ -67,8 +67,9 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 ***
 
 ### Lecture 05 - Common web knowledge
-* SQL, CRUD
-* API (viz twitter api), REST
+* Windows Linux Subsystem
+* SQL, CRUD, MySQL, PostgreSQL, SQLite
+* API (viz twitter api), REST, Postman
 * vim, janus, ssh, zsh, oh-my-zsh, fish, oh-my-fish, screen, tmux
   + https://github.com/carlhuda/janus
   + http://vim-adventures.com/
@@ -93,6 +94,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * NoSQL
 * SSME
 * Homework: vim-adventures.com
+* Homework: Odpovednik
 
 ***
 
