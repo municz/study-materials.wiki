@@ -45,10 +45,10 @@ inspirován https://www.phusionpassenger.com/library/walkthroughs/deploy/ruby/aw
 * po opětovném přihlášení nainstalujeme Ruby
 
   ```bash
-  # Nainstalujeme ruby 2.4.1
-  rbenv install 2.4.1
-  # Nastavime ruby 2.4.1 jako vychozi ruby
-  rbenv global 2.4.1
+  # Nainstalujeme ruby 2.5.0
+  RUBY_CONFIGURE_OPTS=--disable-install-doc rbenv install 2.5.0
+  # Nastavime ruby 2.5.0 jako vychozi ruby
+  rbenv global 2.5.0
   # pro přeskočení generování lokální dokumentace
   echo "gem: --no-document" > ~/.gemrc
   ```
