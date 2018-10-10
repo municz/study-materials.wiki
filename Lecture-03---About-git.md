@@ -22,12 +22,12 @@ Internet
 * local repository
 
 ### Why do i use git ?
-* because of the company where I work :)
+* because of the company where I've been working :)
 * local repository
 * simple merging
 * rebasing
 * command line and quality graphic tools at the same time
-* give up on graphic tools!! instead of commits history and merging tools
+* be strong and don't use graphic tools!! (with the exception of commits history and merge tools)
 
 ## Creating projets
 
@@ -47,7 +47,7 @@ Internet
 
 > $ git add test.rb
 
-> $ git add . # point for everything
+> $ git add . # dot '.' means everything
 
 
 ### Commit and configuration
@@ -80,13 +80,13 @@ http://git-scm.com/book/en/Customizing-Git-Git-Configuration
 > $ git diff
 
 
-Git does not number each commit as Subversion, but creates unique hash. Only six signs from it should be enough to clearly recognize commit in the frame of repository. Each commit, except the first one, has references to his parents ‘^’.
+Git does't numbered each commit as a Subversion, otherwise it creates unique hash. Only six signs from it should be enough to clearly recognize commit in the frame of repository. Each commit, except the first one, has references to his parents ‘^’.
 
 Graphic tool for Unix https://wiki.gnome.org/Gitg
 
 ### Modification repository 
 
-One of the biggest advantage of git is the possibility to take changes back in the case of mistake.
+One of the biggest Git advantage is the possibility to take changes back in the case of mistake.
 
 > $ git status
 
@@ -98,8 +98,7 @@ One of the biggest advantage of git is the possibility to take changes back in t
 
 > $ git log --oneline
 
-
-- mixed (i'm not using)
+- mixed (i don't use)
 - soft (default)
 - hard (pottencialy dangerous)
 
@@ -112,9 +111,9 @@ We add new file into and then take it out again
 > $ git reset test.rb
 > $ git rm test.rb
 
-There is lot of posibilities how we can take the commit back. **Use Internet!**
+There is a lot of posibilities how we can take the commit back. **Use Internet!**
 
-Now question for you. Where is the difference between:
+Now the question for you. What is the difference between:
 
 > $ git reset HEAD^
 
@@ -177,7 +176,7 @@ During merging can this situation show up: Conflicts on the same line of code, w
 
 > $ git merge devel # ooups!!
 
-I recommend to use graphic tools for conflicts resolving.
+I would like to recommend you to use graphic tools for conflicts resolving.
 http://meldmerge.org/
 http://git-scm.com/book/en/Customizing-Git-Git-Configuration
 
