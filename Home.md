@@ -86,8 +86,8 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * Gemy, Bundler, Rake
 * Curl, Curb, Open-uri, Open-uri-cached
 * ssh
- + port tunneling
- + key login
+  + port tunneling
+  + key login
 * Tor
 * YAML, JSON, XML (a proc ho nemame radi), XPATH (nokogiri) / XPATH Helper
 * nginx, passenger, puma, rainbows, apache2
