@@ -71,6 +71,10 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
   + https://docs.microsoft.com/en-us/windows/wsl/install-win10
 * SQL, CRUD, MySQL, PostgreSQL, SQLite
 * API (viz twitter api), REST, Postman
+  + https://www.restapitutorial.com/lessons/httpmethods.html
+  + http://population.io/
+  + https://getpostman.com/
+  + https://en.wikipedia.org/wiki/Representational_state_transfer 
 * vim, janus, ssh, zsh, oh-my-zsh, fish, oh-my-fish, screen, tmux
   + https://github.com/carlhuda/janus
   + http://vim-adventures.com/
@@ -87,11 +91,12 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 * Tor
 * YAML, JSON, XML (a proc ho nemame radi), XPATH (nokogiri) / XPATH Helper
 * nginx, passenger, puma, rainbows, apache2
-* Regularni vyrazy, Rubular
+* Regularni vyrazy
+  + http://rubular.com/
 * HTML, CSS, SASS, SCSS, ERB, HAML, SLIM
 * Bootstrap, http://getbootstrap.com/, http://materializecss.com/, http://www.patternfly.org/
 * PHP, Nette (a proc ho nemame radi)
-* Javascript, ECMAScript AJAX, jQuery, CoffeScript
+* Javascript, ECMAScript AJAX, jQuery, CoffeScript, Rect, Vue.js
 * NoSQL
 * SSME
 * Homework: vim-adventures.com
