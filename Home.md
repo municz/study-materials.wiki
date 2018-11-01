@@ -68,7 +68,7 @@ This wiki page should serve as the main source of information for Ruby at FI MUN
 
 ### Lecture 05 - Common web knowledge
 * Windows Linux Subsystem
-** https://docs.microsoft.com/en-us/windows/wsl/install-win10
+  + https://docs.microsoft.com/en-us/windows/wsl/install-win10
 * SQL, CRUD, MySQL, PostgreSQL, SQLite
 * API (viz twitter api), REST, Postman
 * vim, janus, ssh, zsh, oh-my-zsh, fish, oh-my-fish, screen, tmux
