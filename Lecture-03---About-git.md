@@ -201,6 +201,22 @@ Download and merge from origin master
 Push changes to origin master
 > $ git push -u origin master
 
+### Our hero git reflog
+Allows to show every chagnes, even reset. Default expiration time for saving changes is 90 days.
+> $ git reflog show
+> $ git reset __commit__
+
+### Interactive rebasing - 
+> $ git checkout -b feature
+> $ echo 'a' > README
+> $ git commit -a ...
+> $ echo 'a' > README
+> $ git commit -a ...
+> $ echo 'a' > README
+> $ git commit -a ...
+> $ git rebase -i HEAD^^
+
+
 Commands to known
 > $ git init
 
