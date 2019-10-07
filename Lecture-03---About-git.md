@@ -208,14 +208,22 @@ Allows to show every chagnes, even reset. Default expiration time for saving cha
 
 ### Interactive rebasing - 
 > $ git checkout -b feature
-> $ echo 'a' > README
-> $ git commit -a ...
-> $ echo 'a' > README
-> $ git commit -a ...
-> $ echo 'a' > README
-> $ git commit -a ...
-> $ git rebase -i HEAD^^
 
+> $ echo 'a' > README
+
+> $ git commit -a ...
+
+> $ echo 'a' > README
+
+> $ git commit -a ...
+
+> $ echo 'a' > README
+
+> $ git commit -a ...
+
+> $ git rebase -i HEAD^^^
+
+Then choose e, s, s and continue with git hints
 
 Commands to known
 > $ git init
@@ -224,25 +232,36 @@ Commands to known
 
 > $ git log 
 
+
 > $ git log --oneline
+
 
 > $ git add .
 
+
 > $ git commit
+
 
 > $ git stash
 
+
 > $ git stash clear
+
 
 > $ git stash apply
 
+
 > $ git reset HEAD^
+
 
 > $ git log --oneline # and then
 
+
 > $ git reset ..some_commit_hash..
 
+
 > $ git config -h
+
 
 > $ git clone ....
 
